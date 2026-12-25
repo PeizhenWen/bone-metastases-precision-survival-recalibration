@@ -1,0 +1,176 @@
+{
+  "n": 10370,
+  "deaths": 6548,
+  "r_c_index_m1": 0.6757,
+  "r_c_index_m1_se": 0.0034,
+  "r_c_index_m2": 0.7052,
+  "r_c_index_m2_se": 0.0033,
+  "r_c_index_pbm_sts": 0.6996,
+  "r_cal_slope_m1": 1.0002,
+  "r_cal_slope_m2": 0.9966,
+  "lrt_chi2_m2_vs_m1": 759.79,
+  "lrt_df": 19,
+  "lrt_p": 7.4915e-149,
+  "km_by_cancer": [
+    {
+      "strata": "Breast Cancer",
+      "time": 3,
+      "surv": 0.9189,
+      "lower": 0.9044,
+      "upper": 0.9336,
+      "n_risk": 1714
+    },
+    {
+      "strata": "Breast Cancer",
+      "time": 6,
+      "surv": 0.8485,
+      "lower": 0.8311,
+      "upper": 0.8661,
+      "n_risk": 1780
+    },
+    {
+      "strata": "Breast Cancer",
+      "time": 12,
+      "surv": 0.7407,
+      "lower": 0.721,
+      "upper": 0.761,
+      "n_risk": 1637
+    },
+    {
+      "strata": "Breast Cancer",
+      "time": 24,
+      "surv": 0.5747,
+      "lower": 0.5535,
+      "upper": 0.5967,
+      "n_risk": 1262
+    },
+    {
+      "strata": "Colorectal Cancer",
+      "time": 3,
+      "surv": 0.8126,
+      "lower": 0.7868,
+      "upper": 0.8391,
+      "n_risk": 725
+    },
+    {
+      "strata": "Colorectal Cancer",
+      "time": 6,
+      "surv": 0.6615,
+      "lower": 0.6311,
+      "upper": 0.6933,
+      "n_risk": 620
+    },
+    {
+      "strata": "Colorectal Cancer",
+      "time": 12,
+      "surv": 0.4798,
+      "lower": 0.4484,
+      "upper": 0.5133,
+      "n_risk": 443
+    },
+    {
+      "strata": "Colorectal Cancer",
+      "time": 24,
+      "surv": 0.2923,
+      "lower": 0.2642,
+      "upper": 0.3235,
+      "n_risk": 252
+    },
+    {
+      "strata": "Non-Small Cell Lung Cancer",
+      "time": 3,
+      "surv": 0.8387,
+      "lower": 0.8247,
+      "upper": 0.8529,
+      "n_risk": 2483
+    },
+    {
+      "strata": "Non-Small Cell Lung Cancer",
+      "time": 6,
+      "surv": 0.7128,
+      "lower": 0.6962,
+      "upper": 0.7297,
+      "n_risk": 2212
+    },
+    {
+      "strata": "Non-Small Cell Lung Cancer",
+      "time": 12,
+      "surv": 0.5393,
+      "lower": 0.5218,
+      "upper": 0.5575,
+      "n_risk": 1741
+    },
+    {
+      "strata": "Non-Small Cell Lung Cancer",
+      "time": 24,
+      "surv": 0.3648,
+      "lower": 0.3483,
+      "upper": 0.3822,
+      "n_risk": 1152
+    },
+    {
+      "strata": "Pancreatic Cancer",
+      "time": 3,
+      "surv": 0.6622,
+      "lower": 0.6208,
+      "upper": 0.7063,
+      "n_risk": 324
+    },
+    {
+      "strata": "Pancreatic Cancer",
+      "time": 6,
+      "surv": 0.4814,
+      "lower": 0.4388,
+      "upper": 0.5282,
+      "n_risk": 239
+    },
+    {
+      "strata": "Pancreatic Cancer",
+      "time": 12,
+      "surv": 0.3146,
+      "lower": 0.2763,
+      "upper": 0.3583,
+      "n_risk": 162
+    },
+    {
+      "strata": "Pancreatic Cancer",
+      "time": 24,
+      "surv": 0.152,
+      "lower": 0.1234,
+      "upper": 0.1871,
+      "n_risk": 68
+    },
+    {
+      "strata": "Prostate Cancer",
+      "time": 3,
+      "surv": 0.9645,
+      "lower": 0.9507,
+      "upper": 0.9786,
+      "n_risk": 913
+    },
+    {
+      "strata": "Prostate Cancer",
+      "time": 6,
+      "surv": 0.9239,
+      "lower": 0.9063,
+      "upper": 0.9419,
+      "n_risk": 1104
+    },
+    {
+      "strata": "Prostate Cancer",
+      "time": 12,
+      "surv": 0.8477,
+      "lower": 0.8262,
+      "upper": 0.8697,
+      "n_risk": 1154
+    },
+    {
+      "strata": "Prostate Cancer",
+      "time": 24,
+      "surv": 0.7072,
+      "lower": 0.682,
+      "upper": 0.7333,
+      "n_risk": 972
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Python Reproducibility Environment
+python==3.10.20
+platform==Darwin-arm64
+numpy==2.2.6
+scipy==1.15.2
+pandas==2.3.3
+statsmodels==0.14.6
+scikit-learn==1.7.2
+lifelines==0.30.0
+matplotlib==3.10.8
+seaborn==0.13.2
+requests==2.33.1
+openpyxl==3.1.5
+pyarrow==23.0.1
+lxml==5.4.0
+beautifulsoup4==4.14.3
+networkx==3.4.2
+patsy==1.0.2
+Pillow==12.0.0
+tqdm==4.67.3

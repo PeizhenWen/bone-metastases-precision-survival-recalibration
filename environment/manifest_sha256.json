@@ -1,0 +1,57 @@
+{
+  "total_files": 10,
+  "code_files": 7,
+  "results_files": 3,
+  "files": [
+    {
+      "path": "code/01_download_full_cohorts.py",
+      "bytes": 11429,
+      "sha256": "548813c6b128383170f0f9948623b6ba9761ec48da92be388475a3cc3589442e"
+    },
+    {
+      "path": "code/02_master_analysis_engine.py",
+      "bytes": 98088,
+      "sha256": "f3561664cf5c4115bcf35cb996abd076617c28826bc5c9110ca054b6df0f4cec"
+    },
+    {
+      "path": "code/02b_r_survival_crosscheck.R",
+      "bytes": 4075,
+      "sha256": "0383e9045252e61cb7e636cc5c717d094ab22a356d98d15cbd6bb245311fde2c"
+    },
+    {
+      "path": "code/02c_prediction_time_upgrade.py",
+      "bytes": 60711,
+      "sha256": "98ef5fb18a29bd6d33afbbfc71d25208b876bdeaca8421e08a4b12deef18a3af"
+    },
+    {
+      "path": "code/02d_incident_extended_metrics.py",
+      "bytes": 20324,
+      "sha256": "0c20e09b20d988e472427f1f15fc4ddbc86737017f91faa71ee60305ef991011"
+    },
+    {
+      "path": "code/02e_incident_transport_audit.py",
+      "bytes": 33481,
+      "sha256": "3f46b69b5aebe7b4c43a009af87f81432837ea4c1623c6a01e8f8171e94227f7"
+    },
+    {
+      "path": "code/03_generate_all_figures.py",
+      "bytes": 25448,
+      "sha256": "81b353a364bf7b733e71f56e99534a595fbd068404ef710fec1a46e7abaa82d8"
+    },
+    {
+      "path": "results/master_results.json",
+      "bytes": 395617,
+      "sha256": "da97b5453b6a63719726ae76d495a0ddbd5da3d4d95f0de0d2662b6de3c3396c"
+    },
+    {
+      "path": "results/prediction_time_partial.json",
+      "bytes": 145145,
+      "sha256": "5ec31a0307aefc8e304cc3db8fbce9bad263555b0fdd879cef8ccc6fc755dfc1"
+    },
+    {
+      "path": "results/r_crosscheck_results.json",
+      "bytes": 3454,
+      "sha256": "d45346aa4c89267f3f0277cfb215a64be416f7fdbeb4e8ec437d1c8d251d1741"
+    }
+  ]
+}

@@ -1,0 +1,5638 @@
+{
+  "incident": {
+    "n": 4073,
+    "deaths": 2627,
+    "c_index_model1": 0.6835,
+    "c_index_model2": 0.7013,
+    "delta_c": 0.0178,
+    "calibration_slope": {
+      "model1": {
+        "slope": 0.9951,
+        "ci_lo": 0.9327,
+        "ci_hi": 1.0575,
+        "p": 1.4086306134596192e-214
+      },
+      "model2": {
+        "slope": 0.96,
+        "ci_lo": 0.9041,
+        "ci_hi": 1.016,
+        "p": 4.49658596104292e-248
+      }
+    },
+    "horizons": {
+      "6": {
+        "km_survival": 0.717,
+        "model1": {
+          "horizon_months": 6,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.717,
+          "pred_surv_mean": 0.7137,
+          "oe_surv_ratio": 1.0046,
+          "oe_mort_ratio": 0.9886,
+          "td_auc": 0.7274,
+          "brier": 0.1745,
+          "brier_null": 0.2029,
+          "ipa": 0.1399,
+          "ici": 0.0102,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 408,
+              "pred_surv": 0.3533,
+              "obs_surv": 0.3673,
+              "obs_lo": 0.3191,
+              "obs_hi": 0.4155
+            },
+            {
+              "decile": 2,
+              "n": 408,
+              "pred_surv": 0.5407,
+              "obs_surv": 0.5324,
+              "obs_lo": 0.4814,
+              "obs_hi": 0.5807
+            },
+            {
+              "decile": 3,
+              "n": 406,
+              "pred_surv": 0.628,
+              "obs_surv": 0.6418,
+              "obs_lo": 0.592,
+              "obs_hi": 0.6872
+            },
+            {
+              "decile": 4,
+              "n": 407,
+              "pred_surv": 0.6827,
+              "obs_surv": 0.6711,
+              "obs_lo": 0.6219,
+              "obs_hi": 0.7154
+            },
+            {
+              "decile": 5,
+              "n": 410,
+              "pred_surv": 0.7292,
+              "obs_surv": 0.7178,
+              "obs_lo": 0.6709,
+              "obs_hi": 0.7592
+            },
+            {
+              "decile": 6,
+              "n": 405,
+              "pred_surv": 0.7684,
+              "obs_surv": 0.763,
+              "obs_lo": 0.7168,
+              "obs_hi": 0.8027
+            },
+            {
+              "decile": 7,
+              "n": 407,
+              "pred_surv": 0.8003,
+              "obs_surv": 0.8007,
+              "obs_lo": 0.7572,
+              "obs_hi": 0.8372
+            },
+            {
+              "decile": 8,
+              "n": 414,
+              "pred_surv": 0.8364,
+              "obs_surv": 0.8371,
+              "obs_lo": 0.797,
+              "obs_hi": 0.8699
+            },
+            {
+              "decile": 9,
+              "n": 400,
+              "pred_surv": 0.8723,
+              "obs_surv": 0.8828,
+              "obs_lo": 0.8462,
+              "obs_hi": 0.9112
+            },
+            {
+              "decile": 10,
+              "n": 408,
+              "pred_surv": 0.927,
+              "obs_surv": 0.9532,
+              "obs_lo": 0.9267,
+              "obs_hi": 0.9703
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0033,
+          "calibration_intercept_logit": 0.0162
+        },
+        "model2": {
+          "horizon_months": 6,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.717,
+          "pred_surv_mean": 0.7137,
+          "oe_surv_ratio": 1.0045,
+          "oe_mort_ratio": 0.9887,
+          "td_auc": 0.7457,
+          "brier": 0.1714,
+          "brier_null": 0.2029,
+          "ipa": 0.1552,
+          "ici": 0.0237,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 408,
+              "pred_surv": 0.329,
+              "obs_surv": 0.3964,
+              "obs_lo": 0.3474,
+              "obs_hi": 0.445
+            },
+            {
+              "decile": 2,
+              "n": 407,
+              "pred_surv": 0.5267,
+              "obs_surv": 0.4913,
+              "obs_lo": 0.4407,
+              "obs_hi": 0.5398
+            },
+            {
+              "decile": 3,
+              "n": 407,
+              "pred_surv": 0.617,
+              "obs_surv": 0.5833,
+              "obs_lo": 0.5327,
+              "obs_hi": 0.6305
+            },
+            {
+              "decile": 4,
+              "n": 407,
+              "pred_surv": 0.6788,
+              "obs_surv": 0.6865,
+              "obs_lo": 0.638,
+              "obs_hi": 0.7299
+            },
+            {
+              "decile": 5,
+              "n": 408,
+              "pred_surv": 0.7276,
+              "obs_surv": 0.7198,
+              "obs_lo": 0.6715,
+              "obs_hi": 0.7623
+            },
+            {
+              "decile": 6,
+              "n": 407,
+              "pred_surv": 0.7702,
+              "obs_surv": 0.7551,
+              "obs_lo": 0.7092,
+              "obs_hi": 0.7947
+            },
+            {
+              "decile": 7,
+              "n": 407,
+              "pred_surv": 0.8071,
+              "obs_surv": 0.822,
+              "obs_lo": 0.7801,
+              "obs_hi": 0.8567
+            },
+            {
+              "decile": 8,
+              "n": 407,
+              "pred_surv": 0.8472,
+              "obs_surv": 0.8359,
+              "obs_lo": 0.7952,
+              "obs_hi": 0.8692
+            },
+            {
+              "decile": 9,
+              "n": 410,
+              "pred_surv": 0.8926,
+              "obs_surv": 0.9089,
+              "obs_lo": 0.8759,
+              "obs_hi": 0.9334
+            },
+            {
+              "decile": 10,
+              "n": 405,
+              "pred_surv": 0.9416,
+              "obs_surv": 0.9687,
+              "obs_lo": 0.9456,
+              "obs_hi": 0.9821
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0033,
+          "calibration_intercept_logit": 0.0162
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "12": {
+        "km_survival": 0.5569,
+        "model1": {
+          "horizon_months": 12,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.5569,
+          "pred_surv_mean": 0.5547,
+          "oe_surv_ratio": 1.004,
+          "oe_mort_ratio": 0.995,
+          "td_auc": 0.7326,
+          "brier": 0.2072,
+          "brier_null": 0.2468,
+          "ipa": 0.1603,
+          "ici": 0.0272,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 408,
+              "pred_surv": 0.1657,
+              "obs_surv": 0.232,
+              "obs_lo": 0.1902,
+              "obs_hi": 0.2764
+            },
+            {
+              "decile": 2,
+              "n": 407,
+              "pred_surv": 0.3235,
+              "obs_surv": 0.3109,
+              "obs_lo": 0.264,
+              "obs_hi": 0.3588
+            },
+            {
+              "decile": 3,
+              "n": 407,
+              "pred_surv": 0.4177,
+              "obs_surv": 0.4144,
+              "obs_lo": 0.3641,
+              "obs_hi": 0.464
+            },
+            {
+              "decile": 4,
+              "n": 407,
+              "pred_surv": 0.4887,
+              "obs_surv": 0.4514,
+              "obs_lo": 0.4001,
+              "obs_hi": 0.5014
+            },
+            {
+              "decile": 5,
+              "n": 408,
+              "pred_surv": 0.5481,
+              "obs_surv": 0.5445,
+              "obs_lo": 0.4937,
+              "obs_hi": 0.5925
+            },
+            {
+              "decile": 6,
+              "n": 407,
+              "pred_surv": 0.6059,
+              "obs_surv": 0.5869,
+              "obs_lo": 0.5343,
+              "obs_hi": 0.6357
+            },
+            {
+              "decile": 7,
+              "n": 409,
+              "pred_surv": 0.6548,
+              "obs_surv": 0.6436,
+              "obs_lo": 0.5926,
+              "obs_hi": 0.6899
+            },
+            {
+              "decile": 8,
+              "n": 406,
+              "pred_surv": 0.7118,
+              "obs_surv": 0.6705,
+              "obs_lo": 0.6205,
+              "obs_hi": 0.7155
+            },
+            {
+              "decile": 9,
+              "n": 407,
+              "pred_surv": 0.7711,
+              "obs_surv": 0.8016,
+              "obs_lo": 0.7576,
+              "obs_hi": 0.8385
+            },
+            {
+              "decile": 10,
+              "n": 407,
+              "pred_surv": 0.8607,
+              "obs_surv": 0.9079,
+              "obs_lo": 0.8734,
+              "obs_hi": 0.9334
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0022,
+          "calibration_intercept_logit": 0.0089
+        },
+        "model2": {
+          "horizon_months": 12,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.5569,
+          "pred_surv_mean": 0.5538,
+          "oe_surv_ratio": 1.0057,
+          "oe_mort_ratio": 0.9929,
+          "td_auc": 0.7623,
+          "brier": 0.1973,
+          "brier_null": 0.2468,
+          "ipa": 0.2004,
+          "ici": 0.0308,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 409,
+              "pred_surv": 0.1402,
+              "obs_surv": 0.2206,
+              "obs_lo": 0.1792,
+              "obs_hi": 0.2649
+            },
+            {
+              "decile": 2,
+              "n": 406,
+              "pred_surv": 0.3018,
+              "obs_surv": 0.2716,
+              "obs_lo": 0.2275,
+              "obs_hi": 0.3175
+            },
+            {
+              "decile": 3,
+              "n": 407,
+              "pred_surv": 0.4002,
+              "obs_surv": 0.382,
+              "obs_lo": 0.3326,
+              "obs_hi": 0.4312
+            },
+            {
+              "decile": 4,
+              "n": 407,
+              "pred_surv": 0.4764,
+              "obs_surv": 0.4413,
+              "obs_lo": 0.3906,
+              "obs_hi": 0.4906
+            },
+            {
+              "decile": 5,
+              "n": 408,
+              "pred_surv": 0.5428,
+              "obs_surv": 0.5206,
+              "obs_lo": 0.468,
+              "obs_hi": 0.5705
+            },
+            {
+              "decile": 6,
+              "n": 407,
+              "pred_surv": 0.6041,
+              "obs_surv": 0.5951,
+              "obs_lo": 0.5433,
+              "obs_hi": 0.643
+            },
+            {
+              "decile": 7,
+              "n": 407,
+              "pred_surv": 0.6603,
+              "obs_surv": 0.6451,
+              "obs_lo": 0.5939,
+              "obs_hi": 0.6916
+            },
+            {
+              "decile": 8,
+              "n": 407,
+              "pred_surv": 0.7249,
+              "obs_surv": 0.7136,
+              "obs_lo": 0.6651,
+              "obs_hi": 0.7564
+            },
+            {
+              "decile": 9,
+              "n": 409,
+              "pred_surv": 0.8012,
+              "obs_surv": 0.843,
+              "obs_lo": 0.8023,
+              "obs_hi": 0.8759
+            },
+            {
+              "decile": 10,
+              "n": 406,
+              "pred_surv": 0.887,
+              "obs_surv": 0.9314,
+              "obs_lo": 0.9001,
+              "obs_hi": 0.9532
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0031,
+          "calibration_intercept_logit": 0.0126
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "24": {
+        "km_survival": 0.3933,
+        "model1": {
+          "horizon_months": 24,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.3933,
+          "pred_surv_mean": 0.3927,
+          "oe_surv_ratio": 1.0015,
+          "oe_mort_ratio": 0.9991,
+          "td_auc": 0.7556,
+          "brier": 0.1932,
+          "brier_null": 0.2386,
+          "ipa": 0.1901,
+          "ici": 0.0288,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 408,
+              "pred_surv": 0.0511,
+              "obs_surv": 0.0733,
+              "obs_lo": 0.0477,
+              "obs_hi": 0.1059
+            },
+            {
+              "decile": 2,
+              "n": 407,
+              "pred_surv": 0.1467,
+              "obs_surv": 0.1504,
+              "obs_lo": 0.1142,
+              "obs_hi": 0.1912
+            },
+            {
+              "decile": 3,
+              "n": 407,
+              "pred_surv": 0.2278,
+              "obs_surv": 0.2581,
+              "obs_lo": 0.2127,
+              "obs_hi": 0.3057
+            },
+            {
+              "decile": 4,
+              "n": 411,
+              "pred_surv": 0.2969,
+              "obs_surv": 0.2829,
+              "obs_lo": 0.236,
+              "obs_hi": 0.3314
+            },
+            {
+              "decile": 5,
+              "n": 406,
+              "pred_surv": 0.363,
+              "obs_surv": 0.3205,
+              "obs_lo": 0.2725,
+              "obs_hi": 0.3694
+            },
+            {
+              "decile": 6,
+              "n": 406,
+              "pred_surv": 0.4299,
+              "obs_surv": 0.3766,
+              "obs_lo": 0.3245,
+              "obs_hi": 0.4284
+            },
+            {
+              "decile": 7,
+              "n": 407,
+              "pred_surv": 0.4844,
+              "obs_surv": 0.4616,
+              "obs_lo": 0.4066,
+              "obs_hi": 0.5148
+            },
+            {
+              "decile": 8,
+              "n": 407,
+              "pred_surv": 0.5548,
+              "obs_surv": 0.5485,
+              "obs_lo": 0.4946,
+              "obs_hi": 0.5992
+            },
+            {
+              "decile": 9,
+              "n": 411,
+              "pred_surv": 0.6298,
+              "obs_surv": 0.6501,
+              "obs_lo": 0.597,
+              "obs_hi": 0.6981
+            },
+            {
+              "decile": 10,
+              "n": 403,
+              "pred_surv": 0.7456,
+              "obs_surv": 0.8189,
+              "obs_lo": 0.7724,
+              "obs_hi": 0.8568
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0006,
+          "calibration_intercept_logit": 0.0025
+        },
+        "model2": {
+          "horizon_months": 24,
+          "n_eligible": 4073,
+          "obs_surv_lt_km": 0.3933,
+          "pred_surv_mean": 0.3898,
+          "oe_surv_ratio": 1.0089,
+          "oe_mort_ratio": 0.9943,
+          "td_auc": 0.7847,
+          "brier": 0.1825,
+          "brier_null": 0.2386,
+          "ipa": 0.2353,
+          "ici": 0.0219,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 408,
+              "pred_surv": 0.0355,
+              "obs_surv": 0.0798,
+              "obs_lo": 0.0529,
+              "obs_hi": 0.1137
+            },
+            {
+              "decile": 2,
+              "n": 407,
+              "pred_surv": 0.1233,
+              "obs_surv": 0.11,
+              "obs_lo": 0.0781,
+              "obs_hi": 0.148
+            },
+            {
+              "decile": 3,
+              "n": 408,
+              "pred_surv": 0.2023,
+              "obs_surv": 0.1841,
+              "obs_lo": 0.1449,
+              "obs_hi": 0.227
+            },
+            {
+              "decile": 4,
+              "n": 406,
+              "pred_surv": 0.2752,
+              "obs_surv": 0.2595,
+              "obs_lo": 0.2148,
+              "obs_hi": 0.3064
+            },
+            {
+              "decile": 5,
+              "n": 408,
+              "pred_surv": 0.346,
+              "obs_surv": 0.3369,
+              "obs_lo": 0.2867,
+              "obs_hi": 0.3878
+            },
+            {
+              "decile": 6,
+              "n": 407,
+              "pred_surv": 0.4159,
+              "obs_surv": 0.414,
+              "obs_lo": 0.3607,
+              "obs_hi": 0.4665
+            },
+            {
+              "decile": 7,
+              "n": 407,
+              "pred_surv": 0.4831,
+              "obs_surv": 0.4457,
+              "obs_lo": 0.3915,
+              "obs_hi": 0.4984
+            },
+            {
+              "decile": 8,
+              "n": 407,
+              "pred_surv": 0.5611,
+              "obs_surv": 0.5728,
+              "obs_lo": 0.5191,
+              "obs_hi": 0.6228
+            },
+            {
+              "decile": 9,
+              "n": 407,
+              "pred_surv": 0.6662,
+              "obs_surv": 0.6807,
+              "obs_lo": 0.6272,
+              "obs_hi": 0.7283
+            },
+            {
+              "decile": 10,
+              "n": 408,
+              "pred_surv": 0.7897,
+              "obs_surv": 0.842,
+              "obs_lo": 0.798,
+              "obs_hi": 0.8773
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0035,
+          "calibration_intercept_logit": 0.0147
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      }
+    },
+    "reclassification_12m_50pct": {
+      "horizon": 12,
+      "cutoff": 0.5,
+      "nri_total": 0.0573,
+      "nri_survivors_upgraded": 0.0068,
+      "nri_nonsurvivors_downgraded": 0.0506,
+      "idi": 0.035,
+      "n_upgraded": 225,
+      "pct_upgraded": 5.52,
+      "obs_surv_upgraded": 0.5882,
+      "n_downgraded": 290,
+      "pct_downgraded": 7.12,
+      "obs_surv_downgraded": 0.3858,
+      "n_total_reclassified": 515,
+      "pct_total_reclassified": 12.64
+    },
+    "decision_curve_12m": [
+      {
+        "threshold": 0.2,
+        "nb_model1": 0.44713,
+        "nb_model2": 0.44479,
+        "nb_treat_all": 0.44618,
+        "delta_nb": -0.00234,
+        "net_true_positives_per_100": -0.23,
+        "avoided_overtreatment_per_100": -0.94,
+        "selected_model2": 0.9224
+      },
+      {
+        "threshold": 0.25,
+        "nb_model1": 0.41299,
+        "nb_model2": 0.41203,
+        "nb_treat_all": 0.40926,
+        "delta_nb": -0.00096,
+        "net_true_positives_per_100": -0.1,
+        "avoided_overtreatment_per_100": -0.29,
+        "selected_model2": 0.8934
+      },
+      {
+        "threshold": 0.3,
+        "nb_model1": 0.37719,
+        "nb_model2": 0.38192,
+        "nb_treat_all": 0.36706,
+        "delta_nb": 0.00473,
+        "net_true_positives_per_100": 0.47,
+        "avoided_overtreatment_per_100": 1.1,
+        "selected_model2": 0.8534
+      },
+      {
+        "threshold": 0.35,
+        "nb_model1": 0.34159,
+        "nb_model2": 0.3486,
+        "nb_treat_all": 0.31838,
+        "delta_nb": 0.00701,
+        "net_true_positives_per_100": 0.7,
+        "avoided_overtreatment_per_100": 1.3,
+        "selected_model2": 0.8046
+      },
+      {
+        "threshold": 0.4,
+        "nb_model1": 0.30508,
+        "nb_model2": 0.31459,
+        "nb_treat_all": 0.26157,
+        "delta_nb": 0.00951,
+        "net_true_positives_per_100": 0.95,
+        "avoided_overtreatment_per_100": 1.43,
+        "selected_model2": 0.7503
+      },
+      {
+        "threshold": 0.45,
+        "nb_model1": 0.26462,
+        "nb_model2": 0.2815,
+        "nb_treat_all": 0.19444,
+        "delta_nb": 0.01688,
+        "net_true_positives_per_100": 1.69,
+        "avoided_overtreatment_per_100": 2.06,
+        "selected_model2": 0.6862
+      },
+      {
+        "threshold": 0.5,
+        "nb_model1": 0.22415,
+        "nb_model2": 0.25152,
+        "nb_treat_all": 0.11389,
+        "delta_nb": 0.02737,
+        "net_true_positives_per_100": 2.74,
+        "avoided_overtreatment_per_100": 2.74,
+        "selected_model2": 0.6177
+      },
+      {
+        "threshold": 0.55,
+        "nb_model1": 0.1887,
+        "nb_model2": 0.2167,
+        "nb_treat_all": 0.01543,
+        "delta_nb": 0.028,
+        "net_true_positives_per_100": 2.8,
+        "avoided_overtreatment_per_100": 2.29,
+        "selected_model2": 0.5389
+      },
+      {
+        "threshold": 0.6,
+        "nb_model1": 0.16432,
+        "nb_model2": 0.17952,
+        "nb_treat_all": -0.10764,
+        "delta_nb": 0.0152,
+        "net_true_positives_per_100": 1.52,
+        "avoided_overtreatment_per_100": 1.01,
+        "selected_model2": 0.4569
+      },
+      {
+        "threshold": 0.65,
+        "nb_model1": 0.1259,
+        "nb_model2": 0.16117,
+        "nb_treat_all": -0.26587,
+        "delta_nb": 0.03527,
+        "net_true_positives_per_100": 3.53,
+        "avoided_overtreatment_per_100": 1.9,
+        "selected_model2": 0.3695
+      },
+      {
+        "threshold": 0.7,
+        "nb_model1": 0.09941,
+        "nb_model2": 0.12802,
+        "nb_treat_all": -0.47685,
+        "delta_nb": 0.02861,
+        "net_true_positives_per_100": 2.86,
+        "avoided_overtreatment_per_100": 1.23,
+        "selected_model2": 0.2863
+      },
+      {
+        "threshold": 0.75,
+        "nb_model1": 0.08666,
+        "nb_model2": 0.10733,
+        "nb_treat_all": -0.77222,
+        "delta_nb": 0.02067,
+        "net_true_positives_per_100": 2.07,
+        "avoided_overtreatment_per_100": 0.69,
+        "selected_model2": 0.2092
+      },
+      {
+        "threshold": 0.8,
+        "nb_model1": 0.06146,
+        "nb_model2": 0.09279,
+        "nb_treat_all": -1.21528,
+        "delta_nb": 0.03133,
+        "net_true_positives_per_100": 3.13,
+        "avoided_overtreatment_per_100": 0.78,
+        "selected_model2": 0.1495
+      }
+    ],
+    "by_cancer": {
+      "Breast Cancer": {
+        "n": 819,
+        "deaths": 479,
+        "c_model1": 0.6712,
+        "c_model2": 0.715,
+        "delta_c": 0.0438
+      },
+      "Colorectal Cancer": {
+        "n": 791,
+        "deaths": 564,
+        "c_model1": 0.6541,
+        "c_model2": 0.6569,
+        "delta_c": 0.0028
+      },
+      "Non-Small Cell Lung Cancer": {
+        "n": 1613,
+        "deaths": 1094,
+        "c_model1": 0.6046,
+        "c_model2": 0.6311,
+        "delta_c": 0.0265
+      },
+      "Pancreatic Cancer": {
+        "n": 421,
+        "deaths": 343,
+        "c_model1": 0.6471,
+        "c_model2": 0.6531,
+        "delta_c": 0.006
+      },
+      "Prostate Cancer": {
+        "n": 429,
+        "deaths": 147,
+        "c_model1": 0.682,
+        "c_model2": 0.714,
+        "delta_c": 0.032
+      }
+    }
+  },
+  "incident_clinical": {
+    "subtype_survival": {
+      "Breast_HRneg_HER2pos": {
+        "n": 50,
+        "deaths": 30,
+        "median_os": 20.45,
+        "median_ci_lo": 8.11,
+        "median_ci_hi": 54.81,
+        "horizons": {
+          "3": {
+            "surv": 0.8587,
+            "ci_lo": 0.7262,
+            "ci_hi": 0.93,
+            "n_at_risk": 42
+          },
+          "6": {
+            "surv": 0.6951,
+            "ci_lo": 0.546,
+            "ci_hi": 0.8037,
+            "n_at_risk": 33
+          },
+          "12": {
+            "surv": 0.6508,
+            "ci_lo": 0.4992,
+            "ci_hi": 0.7668,
+            "n_at_risk": 28
+          },
+          "24": {
+            "surv": 0.4198,
+            "ci_lo": 0.2696,
+            "ci_hi": 0.5629,
+            "n_at_risk": 14
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53mut": {
+        "n": 172,
+        "deaths": 120,
+        "median_os": 14.5,
+        "median_ci_lo": 11.92,
+        "median_ci_hi": 18.28,
+        "horizons": {
+          "3": {
+            "surv": 0.8747,
+            "ci_lo": 0.8143,
+            "ci_hi": 0.9165,
+            "n_at_risk": 143
+          },
+          "6": {
+            "surv": 0.751,
+            "ci_lo": 0.6774,
+            "ci_hi": 0.8102,
+            "n_at_risk": 121
+          },
+          "12": {
+            "surv": 0.5729,
+            "ci_lo": 0.4924,
+            "ci_hi": 0.6453,
+            "n_at_risk": 83
+          },
+          "24": {
+            "surv": 0.3413,
+            "ci_lo": 0.2643,
+            "ci_hi": 0.4196,
+            "n_at_risk": 40
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53wt": {
+        "n": 327,
+        "deaths": 163,
+        "median_os": 38.71,
+        "median_ci_lo": 34.46,
+        "median_ci_hi": 45.21,
+        "horizons": {
+          "3": {
+            "surv": 0.9652,
+            "ci_lo": 0.938,
+            "ci_hi": 0.9806,
+            "n_at_risk": 299
+          },
+          "6": {
+            "surv": 0.9197,
+            "ci_lo": 0.8835,
+            "ci_hi": 0.9451,
+            "n_at_risk": 282
+          },
+          "12": {
+            "surv": 0.847,
+            "ci_lo": 0.8016,
+            "ci_hi": 0.8828,
+            "n_at_risk": 250
+          },
+          "24": {
+            "surv": 0.6561,
+            "ci_lo": 0.5969,
+            "ci_hi": 0.7088,
+            "n_at_risk": 159
+          }
+        }
+      },
+      "Breast_HRpos_HER2pos": {
+        "n": 74,
+        "deaths": 30,
+        "median_os": 55.7,
+        "median_ci_lo": 28.96,
+        "median_ci_hi": 78.58,
+        "horizons": {
+          "3": {
+            "surv": 0.9577,
+            "ci_lo": 0.8745,
+            "ci_hi": 0.9862,
+            "n_at_risk": 66
+          },
+          "6": {
+            "surv": 0.9282,
+            "ci_lo": 0.836,
+            "ci_hi": 0.9695,
+            "n_at_risk": 62
+          },
+          "12": {
+            "surv": 0.7996,
+            "ci_lo": 0.6793,
+            "ci_hi": 0.8787,
+            "n_at_risk": 48
+          },
+          "24": {
+            "surv": 0.7035,
+            "ci_lo": 0.5686,
+            "ci_hi": 0.8033,
+            "n_at_risk": 34
+          }
+        }
+      },
+      "Breast_TNBC": {
+        "n": 196,
+        "deaths": 136,
+        "median_os": 9.11,
+        "median_ci_lo": 7.23,
+        "median_ci_hi": 10.92,
+        "horizons": {
+          "3": {
+            "surv": 0.8047,
+            "ci_lo": 0.7408,
+            "ci_hi": 0.8544,
+            "n_at_risk": 152
+          },
+          "6": {
+            "surv": 0.621,
+            "ci_lo": 0.5472,
+            "ci_hi": 0.6862,
+            "n_at_risk": 113
+          },
+          "12": {
+            "surv": 0.4012,
+            "ci_lo": 0.3289,
+            "ci_hi": 0.4723,
+            "n_at_risk": 63
+          },
+          "24": {
+            "surv": 0.269,
+            "ci_lo": 0.2018,
+            "ci_hi": 0.3406,
+            "n_at_risk": 34
+          }
+        }
+      },
+      "CRC_BRAF": {
+        "n": 78,
+        "deaths": 58,
+        "median_os": 8.03,
+        "median_ci_lo": 5.17,
+        "median_ci_hi": 11.65,
+        "horizons": {
+          "3": {
+            "surv": 0.8281,
+            "ci_lo": 0.7225,
+            "ci_hi": 0.8964,
+            "n_at_risk": 62
+          },
+          "6": {
+            "surv": 0.5735,
+            "ci_lo": 0.4537,
+            "ci_hi": 0.6762,
+            "n_at_risk": 42
+          },
+          "12": {
+            "surv": 0.3665,
+            "ci_lo": 0.2557,
+            "ci_hi": 0.4777,
+            "n_at_risk": 23
+          },
+          "24": {
+            "surv": 0.2006,
+            "ci_lo": 0.1126,
+            "ci_hi": 0.3067,
+            "n_at_risk": 8
+          }
+        }
+      },
+      "CRC_KRAS": {
+        "n": 391,
+        "deaths": 292,
+        "median_os": 8.49,
+        "median_ci_lo": 7.31,
+        "median_ci_hi": 9.51,
+        "horizons": {
+          "3": {
+            "surv": 0.7873,
+            "ci_lo": 0.742,
+            "ci_hi": 0.8256,
+            "n_at_risk": 284
+          },
+          "6": {
+            "surv": 0.6123,
+            "ci_lo": 0.56,
+            "ci_hi": 0.6604,
+            "n_at_risk": 213
+          },
+          "12": {
+            "surv": 0.3911,
+            "ci_lo": 0.3394,
+            "ci_hi": 0.4423,
+            "n_at_risk": 123
+          },
+          "24": {
+            "surv": 0.1986,
+            "ci_lo": 0.1557,
+            "ci_hi": 0.2454,
+            "n_at_risk": 52
+          }
+        }
+      },
+      "CRC_KRAS_BRAF_WT": {
+        "n": 322,
+        "deaths": 214,
+        "median_os": 12.37,
+        "median_ci_lo": 9.82,
+        "median_ci_hi": 15.22,
+        "horizons": {
+          "3": {
+            "surv": 0.8072,
+            "ci_lo": 0.7588,
+            "ci_hi": 0.8469,
+            "n_at_risk": 245
+          },
+          "6": {
+            "surv": 0.6574,
+            "ci_lo": 0.6011,
+            "ci_hi": 0.7076,
+            "n_at_risk": 195
+          },
+          "12": {
+            "surv": 0.5153,
+            "ci_lo": 0.4567,
+            "ci_hi": 0.5708,
+            "n_at_risk": 138
+          },
+          "24": {
+            "surv": 0.3492,
+            "ci_lo": 0.2924,
+            "ci_hi": 0.4065,
+            "n_at_risk": 75
+          }
+        }
+      },
+      "NSCLC_ALK_ROS1_RET": {
+        "n": 118,
+        "deaths": 59,
+        "median_os": 47.7,
+        "median_ci_lo": 34.65,
+        "median_ci_hi": 66.9,
+        "horizons": {
+          "3": {
+            "surv": 0.8974,
+            "ci_lo": 0.8265,
+            "ci_hi": 0.9404,
+            "n_at_risk": 105
+          },
+          "6": {
+            "surv": 0.8627,
+            "ci_lo": 0.7856,
+            "ci_hi": 0.9135,
+            "n_at_risk": 97
+          },
+          "12": {
+            "surv": 0.7721,
+            "ci_lo": 0.6835,
+            "ci_hi": 0.8388,
+            "n_at_risk": 84
+          },
+          "24": {
+            "surv": 0.6758,
+            "ci_lo": 0.5795,
+            "ci_hi": 0.7547,
+            "n_at_risk": 64
+          }
+        }
+      },
+      "NSCLC_EGFR_Act": {
+        "n": 377,
+        "deaths": 244,
+        "median_os": 21.14,
+        "median_ci_lo": 18.02,
+        "median_ci_hi": 26.29,
+        "horizons": {
+          "3": {
+            "surv": 0.9001,
+            "ci_lo": 0.8648,
+            "ci_hi": 0.9266,
+            "n_at_risk": 330
+          },
+          "6": {
+            "surv": 0.8296,
+            "ci_lo": 0.7868,
+            "ci_hi": 0.8646,
+            "n_at_risk": 288
+          },
+          "12": {
+            "surv": 0.658,
+            "ci_lo": 0.6055,
+            "ci_hi": 0.7053,
+            "n_at_risk": 217
+          },
+          "24": {
+            "surv": 0.46,
+            "ci_lo": 0.4045,
+            "ci_hi": 0.5136,
+            "n_at_risk": 126
+          }
+        }
+      },
+      "NSCLC_KRAS_STK11wt": {
+        "n": 274,
+        "deaths": 167,
+        "median_os": 15.72,
+        "median_ci_lo": 12.46,
+        "median_ci_hi": 20.59,
+        "horizons": {
+          "3": {
+            "surv": 0.8222,
+            "ci_lo": 0.7711,
+            "ci_hi": 0.8629,
+            "n_at_risk": 217
+          },
+          "6": {
+            "surv": 0.7128,
+            "ci_lo": 0.6539,
+            "ci_hi": 0.7634,
+            "n_at_risk": 178
+          },
+          "12": {
+            "surv": 0.572,
+            "ci_lo": 0.508,
+            "ci_hi": 0.6308,
+            "n_at_risk": 127
+          },
+          "24": {
+            "surv": 0.3948,
+            "ci_lo": 0.3308,
+            "ci_hi": 0.4581,
+            "n_at_risk": 73
+          }
+        }
+      },
+      "NSCLC_Other_WT": {
+        "n": 508,
+        "deaths": 378,
+        "median_os": 11.57,
+        "median_ci_lo": 10.1,
+        "median_ci_hi": 13.38,
+        "horizons": {
+          "3": {
+            "surv": 0.832,
+            "ci_lo": 0.7962,
+            "ci_hi": 0.862,
+            "n_at_risk": 410
+          },
+          "6": {
+            "surv": 0.6921,
+            "ci_lo": 0.6492,
+            "ci_hi": 0.7308,
+            "n_at_risk": 332
+          },
+          "12": {
+            "surv": 0.4891,
+            "ci_lo": 0.4433,
+            "ci_hi": 0.5332,
+            "n_at_risk": 220
+          },
+          "24": {
+            "surv": 0.3191,
+            "ci_lo": 0.276,
+            "ci_hi": 0.3629,
+            "n_at_risk": 122
+          }
+        }
+      },
+      "NSCLC_STK11_KEAP1": {
+        "n": 336,
+        "deaths": 246,
+        "median_os": 8.97,
+        "median_ci_lo": 7.34,
+        "median_ci_hi": 10.32,
+        "horizons": {
+          "3": {
+            "surv": 0.7914,
+            "ci_lo": 0.743,
+            "ci_hi": 0.8316,
+            "n_at_risk": 254
+          },
+          "6": {
+            "surv": 0.6272,
+            "ci_lo": 0.5717,
+            "ci_hi": 0.6775,
+            "n_at_risk": 197
+          },
+          "12": {
+            "surv": 0.4043,
+            "ci_lo": 0.3492,
+            "ci_hi": 0.4587,
+            "n_at_risk": 116
+          },
+          "24": {
+            "surv": 0.2876,
+            "ci_lo": 0.2359,
+            "ci_hi": 0.3412,
+            "n_at_risk": 63
+          }
+        }
+      },
+      "Pancreas_KRAS_Mut": {
+        "n": 337,
+        "deaths": 287,
+        "median_os": 4.83,
+        "median_ci_lo": 3.95,
+        "median_ci_hi": 5.54,
+        "horizons": {
+          "3": {
+            "surv": 0.6459,
+            "ci_lo": 0.5914,
+            "ci_hi": 0.6951,
+            "n_at_risk": 207
+          },
+          "6": {
+            "surv": 0.4229,
+            "ci_lo": 0.3683,
+            "ci_hi": 0.4765,
+            "n_at_risk": 130
+          },
+          "12": {
+            "surv": 0.2369,
+            "ci_lo": 0.1907,
+            "ci_hi": 0.286,
+            "n_at_risk": 66
+          },
+          "24": {
+            "surv": 0.0883,
+            "ci_lo": 0.0567,
+            "ci_hi": 0.1284,
+            "n_at_risk": 17
+          }
+        }
+      },
+      "Pancreas_KRAS_WT": {
+        "n": 84,
+        "deaths": 56,
+        "median_os": 15.6,
+        "median_ci_lo": 8.07,
+        "median_ci_hi": 21.8,
+        "horizons": {
+          "3": {
+            "surv": 0.7435,
+            "ci_lo": 0.634,
+            "ci_hi": 0.8247,
+            "n_at_risk": 57
+          },
+          "6": {
+            "surv": 0.6897,
+            "ci_lo": 0.5756,
+            "ci_hi": 0.7788,
+            "n_at_risk": 50
+          },
+          "12": {
+            "surv": 0.5606,
+            "ci_lo": 0.4413,
+            "ci_hi": 0.664,
+            "n_at_risk": 39
+          },
+          "24": {
+            "surv": 0.3269,
+            "ci_lo": 0.2135,
+            "ci_hi": 0.4451,
+            "n_at_risk": 16
+          }
+        }
+      },
+      "Prostate_AR_RB1_or_MultiTSG": {
+        "n": 73,
+        "deaths": 47,
+        "median_os": 27.04,
+        "median_ci_lo": 15.47,
+        "median_ci_hi": 34.21,
+        "horizons": {
+          "3": {
+            "surv": 0.9138,
+            "ci_lo": 0.8182,
+            "ci_hi": 0.9603,
+            "n_at_risk": 63
+          },
+          "6": {
+            "surv": 0.8261,
+            "ci_lo": 0.714,
+            "ci_hi": 0.8973,
+            "n_at_risk": 56
+          },
+          "12": {
+            "surv": 0.671,
+            "ci_lo": 0.544,
+            "ci_hi": 0.77,
+            "n_at_risk": 42
+          },
+          "24": {
+            "surv": 0.5367,
+            "ci_lo": 0.4067,
+            "ci_hi": 0.6502,
+            "n_at_risk": 30
+          }
+        }
+      },
+      "Prostate_Single_TP53_or_PTEN": {
+        "n": 108,
+        "deaths": 36,
+        "median_os": null,
+        "median_ci_lo": 38.2,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9626,
+            "ci_lo": 0.9035,
+            "ci_hi": 0.9858,
+            "n_at_risk": 103
+          },
+          "6": {
+            "surv": 0.9344,
+            "ci_lo": 0.8673,
+            "ci_hi": 0.9682,
+            "n_at_risk": 99
+          },
+          "12": {
+            "surv": 0.8633,
+            "ci_lo": 0.7799,
+            "ci_hi": 0.9168,
+            "n_at_risk": 82
+          },
+          "24": {
+            "surv": 0.7392,
+            "ci_lo": 0.6376,
+            "ci_hi": 0.8163,
+            "n_at_risk": 57
+          }
+        }
+      },
+      "Prostate_TSG_Intact_AR_WT": {
+        "n": 248,
+        "deaths": 64,
+        "median_os": null,
+        "median_ci_lo": 62.97,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9747,
+            "ci_lo": 0.9446,
+            "ci_hi": 0.9886,
+            "n_at_risk": 227
+          },
+          "6": {
+            "surv": 0.9438,
+            "ci_lo": 0.9052,
+            "ci_hi": 0.967,
+            "n_at_risk": 209
+          },
+          "12": {
+            "surv": 0.9009,
+            "ci_lo": 0.8532,
+            "ci_hi": 0.9337,
+            "n_at_risk": 172
+          },
+          "24": {
+            "surv": 0.7814,
+            "ci_lo": 0.7144,
+            "ci_hi": 0.8345,
+            "n_at_risk": 117
+          }
+        }
+      }
+    },
+    "subtype_rank_12m": [
+      "Prostate_TSG_Intact_AR_WT",
+      "Prostate_Single_TP53_or_PTEN",
+      "Breast_HRpos_HER2neg_TP53wt",
+      "Breast_HRpos_HER2pos",
+      "NSCLC_ALK_ROS1_RET",
+      "Prostate_AR_RB1_or_MultiTSG",
+      "NSCLC_EGFR_Act",
+      "Breast_HRneg_HER2pos",
+      "Breast_HRpos_HER2neg_TP53mut",
+      "NSCLC_KRAS_STK11wt",
+      "Pancreas_KRAS_WT",
+      "CRC_KRAS_BRAF_WT",
+      "NSCLC_Other_WT",
+      "NSCLC_STK11_KEAP1",
+      "Breast_TNBC",
+      "CRC_KRAS",
+      "CRC_BRAF",
+      "Pancreas_KRAS_Mut"
+    ],
+    "legacy_tier_counts": {
+      "Poor": 2619,
+      "Favorable": 801,
+      "Intermediate": 653
+    },
+    "legacy_tier_survival": {
+      "Favorable": {
+        "n": 801,
+        "deaths": 324,
+        "median_os": 48.59,
+        "median_ci_lo": 43.0,
+        "median_ci_hi": 59.54,
+        "horizons": {
+          "3": {
+            "surv": 0.9584,
+            "ci_lo": 0.9417,
+            "ci_hi": 0.9704,
+            "n_at_risk": 725
+          },
+          "6": {
+            "surv": 0.9129,
+            "ci_lo": 0.8904,
+            "ci_hi": 0.9309,
+            "n_at_risk": 674
+          },
+          "12": {
+            "surv": 0.8325,
+            "ci_lo": 0.8034,
+            "ci_hi": 0.8577,
+            "n_at_risk": 558
+          },
+          "24": {
+            "surv": 0.6937,
+            "ci_lo": 0.6569,
+            "ci_hi": 0.7274,
+            "n_at_risk": 383
+          }
+        },
+        "n_score_median": 10
+      },
+      "Intermediate": {
+        "n": 653,
+        "deaths": 409,
+        "median_os": 16.16,
+        "median_ci_lo": 13.82,
+        "median_ci_hi": 20.11,
+        "horizons": {
+          "3": {
+            "surv": 0.8758,
+            "ci_lo": 0.8476,
+            "ci_hi": 0.8991,
+            "n_at_risk": 547
+          },
+          "6": {
+            "surv": 0.7367,
+            "ci_lo": 0.7003,
+            "ci_hi": 0.7694,
+            "n_at_risk": 449
+          },
+          "12": {
+            "surv": 0.5842,
+            "ci_lo": 0.5437,
+            "ci_hi": 0.6224,
+            "n_at_risk": 322
+          },
+          "24": {
+            "surv": 0.396,
+            "ci_lo": 0.3541,
+            "ci_hi": 0.4374,
+            "n_at_risk": 169
+          }
+        },
+        "n_score_median": 8
+      },
+      "Poor": {
+        "n": 2619,
+        "deaths": 1894,
+        "median_os": 10.68,
+        "median_ci_lo": 9.87,
+        "median_ci_hi": 11.54,
+        "horizons": {
+          "3": {
+            "surv": 0.7955,
+            "ci_lo": 0.7793,
+            "ci_hi": 0.8107,
+            "n_at_risk": 1994
+          },
+          "6": {
+            "surv": 0.6527,
+            "ci_lo": 0.6337,
+            "ci_hi": 0.671,
+            "n_at_risk": 1574
+          },
+          "12": {
+            "surv": 0.4663,
+            "ci_lo": 0.4462,
+            "ci_hi": 0.4862,
+            "n_at_risk": 1041
+          },
+          "24": {
+            "surv": 0.3012,
+            "ci_lo": 0.2821,
+            "ci_hi": 0.3205,
+            "n_at_risk": 549
+          }
+        },
+        "n_score_median": 3
+      }
+    },
+    "model2_tier_survival": {
+      "Tier1": {
+        "n": 852,
+        "deaths": 310,
+        "median_os": 61.06,
+        "median_ci_lo": 49.42,
+        "median_ci_hi": 73.68,
+        "horizons": {
+          "3": {
+            "surv": 0.9612,
+            "ci_lo": 0.9455,
+            "ci_hi": 0.9724,
+            "n_at_risk": 782
+          },
+          "6": {
+            "surv": 0.9363,
+            "ci_lo": 0.9172,
+            "ci_hi": 0.9511,
+            "n_at_risk": 740
+          },
+          "12": {
+            "surv": 0.8783,
+            "ci_lo": 0.8533,
+            "ci_hi": 0.8992,
+            "n_at_risk": 634
+          },
+          "24": {
+            "surv": 0.7429,
+            "ci_lo": 0.7086,
+            "ci_hi": 0.7737,
+            "n_at_risk": 429
+          }
+        }
+      },
+      "Tier2": {
+        "n": 1664,
+        "deaths": 1028,
+        "median_os": 19.2,
+        "median_ci_lo": 16.9,
+        "median_ci_hi": 21.26,
+        "horizons": {
+          "3": {
+            "surv": 0.8893,
+            "ci_lo": 0.873,
+            "ci_hi": 0.9036,
+            "n_at_risk": 1409
+          },
+          "6": {
+            "surv": 0.7791,
+            "ci_lo": 0.7579,
+            "ci_hi": 0.7988,
+            "n_at_risk": 1189
+          },
+          "12": {
+            "surv": 0.6133,
+            "ci_lo": 0.5883,
+            "ci_hi": 0.6374,
+            "n_at_risk": 863
+          },
+          "24": {
+            "surv": 0.4352,
+            "ci_lo": 0.4088,
+            "ci_hi": 0.4612,
+            "n_at_risk": 502
+          }
+        }
+      },
+      "Tier3": {
+        "n": 1123,
+        "deaths": 917,
+        "median_os": 7.79,
+        "median_ci_lo": 6.91,
+        "median_ci_hi": 8.61,
+        "horizons": {
+          "3": {
+            "surv": 0.7697,
+            "ci_lo": 0.7435,
+            "ci_hi": 0.7935,
+            "n_at_risk": 831
+          },
+          "6": {
+            "surv": 0.5774,
+            "ci_lo": 0.5472,
+            "ci_hi": 0.6062,
+            "n_at_risk": 610
+          },
+          "12": {
+            "surv": 0.3574,
+            "ci_lo": 0.3283,
+            "ci_hi": 0.3867,
+            "n_at_risk": 347
+          },
+          "24": {
+            "surv": 0.1857,
+            "ci_lo": 0.1615,
+            "ci_hi": 0.2113,
+            "n_at_risk": 147
+          }
+        }
+      },
+      "Tier4": {
+        "n": 434,
+        "deaths": 372,
+        "median_os": 4.44,
+        "median_ci_lo": 3.59,
+        "median_ci_hi": 5.13,
+        "horizons": {
+          "3": {
+            "surv": 0.5952,
+            "ci_lo": 0.5465,
+            "ci_hi": 0.6405,
+            "n_at_risk": 244
+          },
+          "6": {
+            "surv": 0.4071,
+            "ci_lo": 0.3592,
+            "ci_hi": 0.4544,
+            "n_at_risk": 158
+          },
+          "12": {
+            "surv": 0.2231,
+            "ci_lo": 0.1828,
+            "ci_hi": 0.266,
+            "n_at_risk": 77
+          },
+          "24": {
+            "surv": 0.0818,
+            "ci_lo": 0.0553,
+            "ci_hi": 0.1148,
+            "n_at_risk": 23
+          }
+        }
+      }
+    },
+    "mis_triage": {
+      "nsclc_actionable_n": 495,
+      "nsclc_actionable_in_poor_n": 493,
+      "nsclc_actionable_in_poor_pct": 99.6,
+      "nsclc_actionable_poor_survival": {
+        "n": 493,
+        "deaths": 301,
+        "survival": {
+          "n": 493,
+          "deaths": 301,
+          "median_os": 26.6,
+          "median_ci_lo": 21.26,
+          "median_ci_hi": 29.46,
+          "horizons": {
+            "3": {
+              "surv": 0.899,
+              "ci_lo": 0.8686,
+              "ci_hi": 0.9227,
+              "n_at_risk": 433
+            },
+            "6": {
+              "surv": 0.8371,
+              "ci_lo": 0.8008,
+              "ci_hi": 0.8673,
+              "n_at_risk": 383
+            },
+            "12": {
+              "surv": 0.687,
+              "ci_lo": 0.6424,
+              "ci_hi": 0.7273,
+              "n_at_risk": 300
+            },
+            "24": {
+              "surv": 0.5143,
+              "ci_lo": 0.4659,
+              "ci_hi": 0.5605,
+              "n_at_risk": 189
+            }
+          }
+        }
+      },
+      "tnbc_n": 196,
+      "tnbc_in_favorable_n": 96,
+      "tnbc_in_favorable_pct": 49.0,
+      "tnbc_favorable_survival": {
+        "n": 96,
+        "deaths": 58,
+        "survival": {
+          "n": 96,
+          "deaths": 58,
+          "median_os": 10.13,
+          "median_ci_lo": 7.23,
+          "median_ci_hi": 17.92,
+          "horizons": {
+            "3": {
+              "surv": 0.8466,
+              "ci_lo": 0.7547,
+              "ci_hi": 0.9061,
+              "n_at_risk": 77
+            },
+            "6": {
+              "surv": 0.6662,
+              "ci_lo": 0.5584,
+              "ci_hi": 0.7534,
+              "n_at_risk": 59
+            },
+            "12": {
+              "surv": 0.4654,
+              "ci_lo": 0.3578,
+              "ci_hi": 0.5659,
+              "n_at_risk": 36
+            },
+            "24": {
+              "surv": 0.3742,
+              "ci_lo": 0.2679,
+              "ci_hi": 0.4802,
+              "n_at_risk": 21
+            }
+          }
+        }
+      },
+      "prostate_aggressive_n": 73,
+      "prostate_aggressive_in_favorable_n": 56,
+      "prostate_aggressive_in_favorable_pct": 76.7,
+      "prostate_aggressive_favorable_survival": {
+        "n": 56,
+        "deaths": 33,
+        "survival": {
+          "n": 56,
+          "deaths": 33,
+          "median_os": 28.76,
+          "median_ci_lo": 20.29,
+          "median_ci_hi": 43.0,
+          "horizons": {
+            "3": {
+              "surv": 0.9437,
+              "ci_lo": 0.8356,
+              "ci_hi": 0.9815,
+              "n_at_risk": 50
+            },
+            "6": {
+              "surv": 0.9056,
+              "ci_lo": 0.7879,
+              "ci_hi": 0.9596,
+              "n_at_risk": 47
+            },
+            "12": {
+              "surv": 0.7655,
+              "ci_lo": 0.6237,
+              "ci_hi": 0.8596,
+              "n_at_risk": 37
+            },
+            "24": {
+              "surv": 0.6112,
+              "ci_lo": 0.4586,
+              "ci_hi": 0.7327,
+              "n_at_risk": 26
+            }
+          }
+        }
+      }
+    }
+  },
+  "day30": {
+    "n": 5392,
+    "deaths": 3510,
+    "c_index_model1": 0.7004,
+    "c_index_model2": 0.7228,
+    "delta_c": 0.0225,
+    "calibration_slope": {
+      "model1": {
+        "slope": 0.9961,
+        "ci_lo": 0.9455,
+        "ci_hi": 1.0466,
+        "p": 0.0
+      },
+      "model2": {
+        "slope": 0.9839,
+        "ci_lo": 0.9378,
+        "ci_hi": 1.03,
+        "p": 0.0
+      }
+    },
+    "horizons": {
+      "6": {
+        "km_survival": 0.734,
+        "model1": {
+          "horizon_months": 6,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.734,
+          "pred_surv_mean": 0.7282,
+          "oe_surv_ratio": 1.0081,
+          "oe_mort_ratio": 0.9784,
+          "td_auc": 0.7555,
+          "brier": 0.1623,
+          "brier_null": 0.1952,
+          "ipa": 0.1686,
+          "ici": 0.016,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.357,
+              "obs_surv": 0.3505,
+              "obs_lo": 0.3097,
+              "obs_hi": 0.3915
+            },
+            {
+              "decile": 2,
+              "n": 539,
+              "pred_surv": 0.5567,
+              "obs_surv": 0.5486,
+              "obs_lo": 0.5045,
+              "obs_hi": 0.5904
+            },
+            {
+              "decile": 3,
+              "n": 541,
+              "pred_surv": 0.646,
+              "obs_surv": 0.6331,
+              "obs_lo": 0.5905,
+              "obs_hi": 0.6726
+            },
+            {
+              "decile": 4,
+              "n": 537,
+              "pred_surv": 0.703,
+              "obs_surv": 0.6908,
+              "obs_lo": 0.6488,
+              "obs_hi": 0.7289
+            },
+            {
+              "decile": 5,
+              "n": 540,
+              "pred_surv": 0.7453,
+              "obs_surv": 0.7306,
+              "obs_lo": 0.6904,
+              "obs_hi": 0.7665
+            },
+            {
+              "decile": 6,
+              "n": 538,
+              "pred_surv": 0.7827,
+              "obs_surv": 0.7966,
+              "obs_lo": 0.7594,
+              "obs_hi": 0.8287
+            },
+            {
+              "decile": 7,
+              "n": 541,
+              "pred_surv": 0.8178,
+              "obs_surv": 0.8184,
+              "obs_lo": 0.7825,
+              "obs_hi": 0.8489
+            },
+            {
+              "decile": 8,
+              "n": 541,
+              "pred_surv": 0.8521,
+              "obs_surv": 0.8789,
+              "obs_lo": 0.8479,
+              "obs_hi": 0.9039
+            },
+            {
+              "decile": 9,
+              "n": 543,
+              "pred_surv": 0.8902,
+              "obs_surv": 0.9282,
+              "obs_lo": 0.9027,
+              "obs_hi": 0.9473
+            },
+            {
+              "decile": 10,
+              "n": 532,
+              "pred_surv": 0.9328,
+              "obs_surv": 0.9593,
+              "obs_lo": 0.9383,
+              "obs_hi": 0.9733
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0058,
+          "calibration_intercept_logit": 0.0295
+        },
+        "model2": {
+          "horizon_months": 6,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.734,
+          "pred_surv_mean": 0.7279,
+          "oe_surv_ratio": 1.0085,
+          "oe_mort_ratio": 0.9772,
+          "td_auc": 0.7824,
+          "brier": 0.1566,
+          "brier_null": 0.1952,
+          "ipa": 0.1976,
+          "ici": 0.0238,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.3373,
+              "obs_surv": 0.3341,
+              "obs_lo": 0.2938,
+              "obs_hi": 0.3748
+            },
+            {
+              "decile": 2,
+              "n": 539,
+              "pred_surv": 0.5381,
+              "obs_surv": 0.5046,
+              "obs_lo": 0.461,
+              "obs_hi": 0.5466
+            },
+            {
+              "decile": 3,
+              "n": 539,
+              "pred_surv": 0.6338,
+              "obs_surv": 0.611,
+              "obs_lo": 0.5676,
+              "obs_hi": 0.6514
+            },
+            {
+              "decile": 4,
+              "n": 539,
+              "pred_surv": 0.6962,
+              "obs_surv": 0.6755,
+              "obs_lo": 0.6333,
+              "obs_hi": 0.7139
+            },
+            {
+              "decile": 5,
+              "n": 539,
+              "pred_surv": 0.7458,
+              "obs_surv": 0.7348,
+              "obs_lo": 0.6947,
+              "obs_hi": 0.7705
+            },
+            {
+              "decile": 6,
+              "n": 539,
+              "pred_surv": 0.7879,
+              "obs_surv": 0.8179,
+              "obs_lo": 0.782,
+              "obs_hi": 0.8485
+            },
+            {
+              "decile": 7,
+              "n": 539,
+              "pred_surv": 0.8247,
+              "obs_surv": 0.8405,
+              "obs_lo": 0.8061,
+              "obs_hi": 0.8693
+            },
+            {
+              "decile": 8,
+              "n": 539,
+              "pred_surv": 0.8625,
+              "obs_surv": 0.8998,
+              "obs_lo": 0.8705,
+              "obs_hi": 0.9227
+            },
+            {
+              "decile": 9,
+              "n": 541,
+              "pred_surv": 0.904,
+              "obs_surv": 0.9398,
+              "obs_lo": 0.9159,
+              "obs_hi": 0.957
+            },
+            {
+              "decile": 10,
+              "n": 538,
+              "pred_surv": 0.9486,
+              "obs_surv": 0.977,
+              "obs_lo": 0.9599,
+              "obs_hi": 0.9869
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0061,
+          "calibration_intercept_logit": 0.031
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "12": {
+        "km_survival": 0.5845,
+        "model1": {
+          "horizon_months": 12,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.5845,
+          "pred_surv_mean": 0.5784,
+          "oe_surv_ratio": 1.0106,
+          "oe_mort_ratio": 0.9855,
+          "td_auc": 0.7549,
+          "brier": 0.1968,
+          "brier_null": 0.2429,
+          "ipa": 0.1895,
+          "ici": 0.0247,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.161,
+              "obs_surv": 0.1958,
+              "obs_lo": 0.1623,
+              "obs_hi": 0.2316
+            },
+            {
+              "decile": 2,
+              "n": 539,
+              "pred_surv": 0.3399,
+              "obs_surv": 0.3288,
+              "obs_lo": 0.2874,
+              "obs_hi": 0.3707
+            },
+            {
+              "decile": 3,
+              "n": 540,
+              "pred_surv": 0.4461,
+              "obs_surv": 0.433,
+              "obs_lo": 0.3897,
+              "obs_hi": 0.4754
+            },
+            {
+              "decile": 4,
+              "n": 541,
+              "pred_surv": 0.5209,
+              "obs_surv": 0.5048,
+              "obs_lo": 0.4599,
+              "obs_hi": 0.5479
+            },
+            {
+              "decile": 5,
+              "n": 537,
+              "pred_surv": 0.5815,
+              "obs_surv": 0.5592,
+              "obs_lo": 0.5147,
+              "obs_hi": 0.6013
+            },
+            {
+              "decile": 6,
+              "n": 538,
+              "pred_surv": 0.6363,
+              "obs_surv": 0.63,
+              "obs_lo": 0.5861,
+              "obs_hi": 0.6705
+            },
+            {
+              "decile": 7,
+              "n": 539,
+              "pred_surv": 0.69,
+              "obs_surv": 0.6597,
+              "obs_lo": 0.6165,
+              "obs_hi": 0.6992
+            },
+            {
+              "decile": 8,
+              "n": 544,
+              "pred_surv": 0.7436,
+              "obs_surv": 0.7566,
+              "obs_lo": 0.717,
+              "obs_hi": 0.7915
+            },
+            {
+              "decile": 9,
+              "n": 534,
+              "pred_surv": 0.8014,
+              "obs_surv": 0.8544,
+              "obs_lo": 0.8205,
+              "obs_hi": 0.8823
+            },
+            {
+              "decile": 10,
+              "n": 540,
+              "pred_surv": 0.8644,
+              "obs_surv": 0.9113,
+              "obs_lo": 0.883,
+              "obs_hi": 0.9331
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0061,
+          "calibration_intercept_logit": 0.0251
+        },
+        "model2": {
+          "horizon_months": 12,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.5845,
+          "pred_surv_mean": 0.5765,
+          "oe_surv_ratio": 1.0139,
+          "oe_mort_ratio": 0.9811,
+          "td_auc": 0.7884,
+          "brier": 0.1848,
+          "brier_null": 0.2429,
+          "ipa": 0.2393,
+          "ici": 0.0286,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.1406,
+              "obs_surv": 0.1705,
+              "obs_lo": 0.1387,
+              "obs_hi": 0.205
+            },
+            {
+              "decile": 2,
+              "n": 539,
+              "pred_surv": 0.3128,
+              "obs_surv": 0.2975,
+              "obs_lo": 0.2579,
+              "obs_hi": 0.3381
+            },
+            {
+              "decile": 3,
+              "n": 539,
+              "pred_surv": 0.4241,
+              "obs_surv": 0.3743,
+              "obs_lo": 0.3319,
+              "obs_hi": 0.4166
+            },
+            {
+              "decile": 4,
+              "n": 539,
+              "pred_surv": 0.5059,
+              "obs_surv": 0.4833,
+              "obs_lo": 0.4387,
+              "obs_hi": 0.5264
+            },
+            {
+              "decile": 5,
+              "n": 539,
+              "pred_surv": 0.5766,
+              "obs_surv": 0.5744,
+              "obs_lo": 0.5298,
+              "obs_hi": 0.6164
+            },
+            {
+              "decile": 6,
+              "n": 539,
+              "pred_surv": 0.6371,
+              "obs_surv": 0.6165,
+              "obs_lo": 0.5722,
+              "obs_hi": 0.6577
+            },
+            {
+              "decile": 7,
+              "n": 539,
+              "pred_surv": 0.6941,
+              "obs_surv": 0.6985,
+              "obs_lo": 0.6565,
+              "obs_hi": 0.7364
+            },
+            {
+              "decile": 8,
+              "n": 539,
+              "pred_surv": 0.7548,
+              "obs_surv": 0.7869,
+              "obs_lo": 0.7485,
+              "obs_hi": 0.8202
+            },
+            {
+              "decile": 9,
+              "n": 539,
+              "pred_surv": 0.8234,
+              "obs_surv": 0.8775,
+              "obs_lo": 0.8459,
+              "obs_hi": 0.903
+            },
+            {
+              "decile": 10,
+              "n": 540,
+              "pred_surv": 0.8957,
+              "obs_surv": 0.9504,
+              "obs_lo": 0.9274,
+              "obs_hi": 0.9662
+            }
+          ],
+          "calibration_in_the_large_diff": 0.008,
+          "calibration_intercept_logit": 0.0329
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "24": {
+        "km_survival": 0.4256,
+        "model1": {
+          "horizon_months": 24,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.4256,
+          "pred_surv_mean": 0.4204,
+          "oe_surv_ratio": 1.0124,
+          "oe_mort_ratio": 0.991,
+          "td_auc": 0.7625,
+          "brier": 0.1951,
+          "brier_null": 0.2445,
+          "ipa": 0.2019,
+          "ici": 0.0293,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.0501,
+              "obs_surv": 0.0736,
+              "obs_lo": 0.0519,
+              "obs_hi": 0.1002
+            },
+            {
+              "decile": 2,
+              "n": 541,
+              "pred_surv": 0.1619,
+              "obs_surv": 0.1579,
+              "obs_lo": 0.1252,
+              "obs_hi": 0.1941
+            },
+            {
+              "decile": 3,
+              "n": 538,
+              "pred_surv": 0.2559,
+              "obs_surv": 0.2829,
+              "obs_lo": 0.2429,
+              "obs_hi": 0.3242
+            },
+            {
+              "decile": 4,
+              "n": 539,
+              "pred_surv": 0.3332,
+              "obs_surv": 0.2791,
+              "obs_lo": 0.2387,
+              "obs_hi": 0.3209
+            },
+            {
+              "decile": 5,
+              "n": 539,
+              "pred_surv": 0.3983,
+              "obs_surv": 0.4173,
+              "obs_lo": 0.3726,
+              "obs_hi": 0.4614
+            },
+            {
+              "decile": 6,
+              "n": 538,
+              "pred_surv": 0.4633,
+              "obs_surv": 0.4714,
+              "obs_lo": 0.4253,
+              "obs_hi": 0.5161
+            },
+            {
+              "decile": 7,
+              "n": 548,
+              "pred_surv": 0.5268,
+              "obs_surv": 0.4616,
+              "obs_lo": 0.4148,
+              "obs_hi": 0.5071
+            },
+            {
+              "decile": 8,
+              "n": 536,
+              "pred_surv": 0.596,
+              "obs_surv": 0.5904,
+              "obs_lo": 0.5446,
+              "obs_hi": 0.6333
+            },
+            {
+              "decile": 9,
+              "n": 538,
+              "pred_surv": 0.665,
+              "obs_surv": 0.6952,
+              "obs_lo": 0.6511,
+              "obs_hi": 0.735
+            },
+            {
+              "decile": 10,
+              "n": 535,
+              "pred_surv": 0.7567,
+              "obs_surv": 0.8126,
+              "obs_lo": 0.7736,
+              "obs_hi": 0.8455
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0052,
+          "calibration_intercept_logit": 0.0213
+        },
+        "model2": {
+          "horizon_months": 24,
+          "n_eligible": 5392,
+          "obs_surv_lt_km": 0.4256,
+          "pred_surv_mean": 0.4166,
+          "oe_surv_ratio": 1.0216,
+          "oe_mort_ratio": 0.9846,
+          "td_auc": 0.7945,
+          "brier": 0.1824,
+          "brier_null": 0.2445,
+          "ipa": 0.2538,
+          "ici": 0.0225,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 540,
+              "pred_surv": 0.0362,
+              "obs_surv": 0.0649,
+              "obs_lo": 0.0445,
+              "obs_hi": 0.0905
+            },
+            {
+              "decile": 2,
+              "n": 539,
+              "pred_surv": 0.1337,
+              "obs_surv": 0.1418,
+              "obs_lo": 0.1106,
+              "obs_hi": 0.1766
+            },
+            {
+              "decile": 3,
+              "n": 539,
+              "pred_surv": 0.2262,
+              "obs_surv": 0.214,
+              "obs_lo": 0.178,
+              "obs_hi": 0.2523
+            },
+            {
+              "decile": 4,
+              "n": 539,
+              "pred_surv": 0.3084,
+              "obs_surv": 0.2962,
+              "obs_lo": 0.2545,
+              "obs_hi": 0.339
+            },
+            {
+              "decile": 5,
+              "n": 539,
+              "pred_surv": 0.3819,
+              "obs_surv": 0.3633,
+              "obs_lo": 0.319,
+              "obs_hi": 0.4077
+            },
+            {
+              "decile": 6,
+              "n": 539,
+              "pred_surv": 0.453,
+              "obs_surv": 0.4318,
+              "obs_lo": 0.3865,
+              "obs_hi": 0.4762
+            },
+            {
+              "decile": 7,
+              "n": 539,
+              "pred_surv": 0.5235,
+              "obs_surv": 0.515,
+              "obs_lo": 0.4687,
+              "obs_hi": 0.5593
+            },
+            {
+              "decile": 8,
+              "n": 540,
+              "pred_surv": 0.6008,
+              "obs_surv": 0.5952,
+              "obs_lo": 0.5488,
+              "obs_hi": 0.6385
+            },
+            {
+              "decile": 9,
+              "n": 538,
+              "pred_surv": 0.6967,
+              "obs_surv": 0.7445,
+              "obs_lo": 0.7023,
+              "obs_hi": 0.7816
+            },
+            {
+              "decile": 10,
+              "n": 540,
+              "pred_surv": 0.8054,
+              "obs_surv": 0.8674,
+              "obs_lo": 0.8326,
+              "obs_hi": 0.8954
+            }
+          ],
+          "calibration_in_the_large_diff": 0.009,
+          "calibration_intercept_logit": 0.0369
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      }
+    },
+    "reclassification_12m_50pct": {
+      "horizon": 12,
+      "cutoff": 0.5,
+      "nri_total": 0.0625,
+      "nri_survivors_upgraded": 0.0047,
+      "nri_nonsurvivors_downgraded": 0.0578,
+      "idi": 0.0399,
+      "n_upgraded": 238,
+      "pct_upgraded": 4.41,
+      "obs_surv_upgraded": 0.6114,
+      "n_downgraded": 358,
+      "pct_downgraded": 6.64,
+      "obs_surv_downgraded": 0.3758,
+      "n_total_reclassified": 596,
+      "pct_total_reclassified": 11.05
+    },
+    "decision_curve_12m": [
+      {
+        "threshold": 0.2,
+        "nb_model1": 0.48452,
+        "nb_model2": 0.48403,
+        "nb_treat_all": 0.48061,
+        "delta_nb": -0.00049,
+        "net_true_positives_per_100": -0.05,
+        "avoided_overtreatment_per_100": -0.2,
+        "selected_model2": 0.924
+      },
+      {
+        "threshold": 0.25,
+        "nb_model1": 0.45352,
+        "nb_model2": 0.45658,
+        "nb_treat_all": 0.44598,
+        "delta_nb": 0.00306,
+        "net_true_positives_per_100": 0.31,
+        "avoided_overtreatment_per_100": 0.92,
+        "selected_model2": 0.8954
+      },
+      {
+        "threshold": 0.3,
+        "nb_model1": 0.42011,
+        "nb_model2": 0.42875,
+        "nb_treat_all": 0.40641,
+        "delta_nb": 0.00864,
+        "net_true_positives_per_100": 0.86,
+        "avoided_overtreatment_per_100": 2.02,
+        "selected_model2": 0.8628
+      },
+      {
+        "threshold": 0.35,
+        "nb_model1": 0.38524,
+        "nb_model2": 0.39456,
+        "nb_treat_all": 0.36075,
+        "delta_nb": 0.00932,
+        "net_true_positives_per_100": 0.93,
+        "avoided_overtreatment_per_100": 1.73,
+        "selected_model2": 0.8229
+      },
+      {
+        "threshold": 0.4,
+        "nb_model1": 0.35192,
+        "nb_model2": 0.36365,
+        "nb_treat_all": 0.30748,
+        "delta_nb": 0.01173,
+        "net_true_positives_per_100": 1.17,
+        "avoided_overtreatment_per_100": 1.76,
+        "selected_model2": 0.7763
+      },
+      {
+        "threshold": 0.45,
+        "nb_model1": 0.31523,
+        "nb_model2": 0.3341,
+        "nb_treat_all": 0.24452,
+        "delta_nb": 0.01887,
+        "net_true_positives_per_100": 1.89,
+        "avoided_overtreatment_per_100": 2.31,
+        "selected_model2": 0.7213
+      },
+      {
+        "threshold": 0.5,
+        "nb_model1": 0.27568,
+        "nb_model2": 0.30151,
+        "nb_treat_all": 0.16897,
+        "delta_nb": 0.02583,
+        "net_true_positives_per_100": 2.58,
+        "avoided_overtreatment_per_100": 2.58,
+        "selected_model2": 0.6601
+      },
+      {
+        "threshold": 0.55,
+        "nb_model1": 0.23729,
+        "nb_model2": 0.26774,
+        "nb_treat_all": 0.07664,
+        "delta_nb": 0.03045,
+        "net_true_positives_per_100": 3.04,
+        "avoided_overtreatment_per_100": 2.49,
+        "selected_model2": 0.5892
+      },
+      {
+        "threshold": 0.6,
+        "nb_model1": 0.20596,
+        "nb_model2": 0.23105,
+        "nb_treat_all": -0.03878,
+        "delta_nb": 0.02509,
+        "net_true_positives_per_100": 2.51,
+        "avoided_overtreatment_per_100": 1.67,
+        "selected_model2": 0.5148
+      },
+      {
+        "threshold": 0.65,
+        "nb_model1": 0.16557,
+        "nb_model2": 0.20581,
+        "nb_treat_all": -0.18718,
+        "delta_nb": 0.04024,
+        "net_true_positives_per_100": 4.02,
+        "avoided_overtreatment_per_100": 2.17,
+        "selected_model2": 0.4258
+      },
+      {
+        "threshold": 0.7,
+        "nb_model1": 0.13751,
+        "nb_model2": 0.17476,
+        "nb_treat_all": -0.38504,
+        "delta_nb": 0.03725,
+        "net_true_positives_per_100": 3.73,
+        "avoided_overtreatment_per_100": 1.6,
+        "selected_model2": 0.3407
+      },
+      {
+        "threshold": 0.75,
+        "nb_model1": 0.11041,
+        "nb_model2": 0.14505,
+        "nb_treat_all": -0.66205,
+        "delta_nb": 0.03464,
+        "net_true_positives_per_100": 3.46,
+        "avoided_overtreatment_per_100": 1.15,
+        "selected_model2": 0.2578
+      },
+      {
+        "threshold": 0.8,
+        "nb_model1": 0.08196,
+        "nb_model2": 0.10927,
+        "nb_treat_all": -1.07756,
+        "delta_nb": 0.02731,
+        "net_true_positives_per_100": 2.73,
+        "avoided_overtreatment_per_100": 0.68,
+        "selected_model2": 0.1779
+      }
+    ],
+    "by_cancer": {
+      "Breast Cancer": {
+        "n": 1239,
+        "deaths": 732,
+        "c_model1": 0.6856,
+        "c_model2": 0.7289,
+        "delta_c": 0.0433
+      },
+      "Colorectal Cancer": {
+        "n": 791,
+        "deaths": 564,
+        "c_model1": 0.6787,
+        "c_model2": 0.6838,
+        "delta_c": 0.0051
+      },
+      "Non-Small Cell Lung Cancer": {
+        "n": 2368,
+        "deaths": 1643,
+        "c_model1": 0.6411,
+        "c_model2": 0.6696,
+        "delta_c": 0.0285
+      },
+      "Pancreatic Cancer": {
+        "n": 419,
+        "deaths": 346,
+        "c_model1": 0.6624,
+        "c_model2": 0.6835,
+        "delta_c": 0.0211
+      },
+      "Prostate Cancer": {
+        "n": 575,
+        "deaths": 225,
+        "c_model1": 0.6811,
+        "c_model2": 0.7227,
+        "delta_c": 0.0416
+      }
+    }
+  },
+  "day30_clinical": {
+    "subtype_survival": {
+      "Breast_HRneg_HER2pos": {
+        "n": 61,
+        "deaths": 35,
+        "median_os": 23.15,
+        "median_ci_lo": 16.9,
+        "median_ci_hi": 53.82,
+        "horizons": {
+          "3": {
+            "surv": 0.8852,
+            "ci_lo": 0.7743,
+            "ci_hi": 0.9436,
+            "n_at_risk": 54
+          },
+          "6": {
+            "surv": 0.7865,
+            "ci_lo": 0.6609,
+            "ci_hi": 0.87,
+            "n_at_risk": 46
+          },
+          "12": {
+            "surv": 0.7508,
+            "ci_lo": 0.6207,
+            "ci_hi": 0.8417,
+            "n_at_risk": 42
+          },
+          "24": {
+            "surv": 0.4969,
+            "ci_lo": 0.357,
+            "ci_hi": 0.622,
+            "n_at_risk": 23
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53mut": {
+        "n": 259,
+        "deaths": 186,
+        "median_os": 18.24,
+        "median_ci_lo": 13.91,
+        "median_ci_hi": 20.45,
+        "horizons": {
+          "3": {
+            "surv": 0.879,
+            "ci_lo": 0.8323,
+            "ci_hi": 0.9133,
+            "n_at_risk": 220
+          },
+          "6": {
+            "surv": 0.7664,
+            "ci_lo": 0.7091,
+            "ci_hi": 0.8139,
+            "n_at_risk": 190
+          },
+          "12": {
+            "surv": 0.6254,
+            "ci_lo": 0.5618,
+            "ci_hi": 0.6826,
+            "n_at_risk": 145
+          },
+          "24": {
+            "surv": 0.3852,
+            "ci_lo": 0.3211,
+            "ci_hi": 0.4487,
+            "n_at_risk": 74
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53wt": {
+        "n": 523,
+        "deaths": 268,
+        "median_os": 42.94,
+        "median_ci_lo": 37.72,
+        "median_ci_hi": 48.07,
+        "horizons": {
+          "3": {
+            "surv": 0.967,
+            "ci_lo": 0.9475,
+            "ci_hi": 0.9794,
+            "n_at_risk": 494
+          },
+          "6": {
+            "surv": 0.9179,
+            "ci_lo": 0.8905,
+            "ci_hi": 0.9386,
+            "n_at_risk": 465
+          },
+          "12": {
+            "surv": 0.8455,
+            "ci_lo": 0.8108,
+            "ci_hi": 0.8742,
+            "n_at_risk": 407
+          },
+          "24": {
+            "surv": 0.684,
+            "ci_lo": 0.6396,
+            "ci_hi": 0.7242,
+            "n_at_risk": 285
+          }
+        }
+      },
+      "Breast_HRpos_HER2pos": {
+        "n": 126,
+        "deaths": 50,
+        "median_os": 63.59,
+        "median_ci_lo": 39.12,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9757,
+            "ci_lo": 0.9264,
+            "ci_hi": 0.9921,
+            "n_at_risk": 118
+          },
+          "6": {
+            "surv": 0.9422,
+            "ci_lo": 0.8826,
+            "ci_hi": 0.972,
+            "n_at_risk": 111
+          },
+          "12": {
+            "surv": 0.8545,
+            "ci_lo": 0.7762,
+            "ci_hi": 0.907,
+            "n_at_risk": 96
+          },
+          "24": {
+            "surv": 0.7207,
+            "ci_lo": 0.6263,
+            "ci_hi": 0.7951,
+            "n_at_risk": 70
+          }
+        }
+      },
+      "Breast_TNBC": {
+        "n": 270,
+        "deaths": 193,
+        "median_os": 9.14,
+        "median_ci_lo": 7.04,
+        "median_ci_hi": 10.95,
+        "horizons": {
+          "3": {
+            "surv": 0.7508,
+            "ci_lo": 0.694,
+            "ci_hi": 0.7986,
+            "n_at_risk": 195
+          },
+          "6": {
+            "surv": 0.6185,
+            "ci_lo": 0.5565,
+            "ci_hi": 0.6743,
+            "n_at_risk": 155
+          },
+          "12": {
+            "surv": 0.4193,
+            "ci_lo": 0.3575,
+            "ci_hi": 0.4798,
+            "n_at_risk": 94
+          },
+          "24": {
+            "surv": 0.273,
+            "ci_lo": 0.2164,
+            "ci_hi": 0.3325,
+            "n_at_risk": 52
+          }
+        }
+      },
+      "CRC_BRAF": {
+        "n": 78,
+        "deaths": 59,
+        "median_os": 9.12,
+        "median_ci_lo": 5.37,
+        "median_ci_hi": 13.19,
+        "horizons": {
+          "3": {
+            "surv": 0.7541,
+            "ci_lo": 0.6419,
+            "ci_hi": 0.8355,
+            "n_at_risk": 58
+          },
+          "6": {
+            "surv": 0.5965,
+            "ci_lo": 0.478,
+            "ci_hi": 0.6964,
+            "n_at_risk": 44
+          },
+          "12": {
+            "surv": 0.4242,
+            "ci_lo": 0.3099,
+            "ci_hi": 0.5339,
+            "n_at_risk": 28
+          },
+          "24": {
+            "surv": 0.2477,
+            "ci_lo": 0.1509,
+            "ci_hi": 0.357,
+            "n_at_risk": 12
+          }
+        }
+      },
+      "CRC_KRAS": {
+        "n": 383,
+        "deaths": 292,
+        "median_os": 8.39,
+        "median_ci_lo": 7.45,
+        "median_ci_hi": 10.41,
+        "horizons": {
+          "3": {
+            "surv": 0.7671,
+            "ci_lo": 0.7208,
+            "ci_hi": 0.8068,
+            "n_at_risk": 280
+          },
+          "6": {
+            "surv": 0.6145,
+            "ci_lo": 0.5625,
+            "ci_hi": 0.6622,
+            "n_at_risk": 218
+          },
+          "12": {
+            "surv": 0.4017,
+            "ci_lo": 0.35,
+            "ci_hi": 0.4528,
+            "n_at_risk": 126
+          },
+          "24": {
+            "surv": 0.2227,
+            "ci_lo": 0.1782,
+            "ci_hi": 0.2705,
+            "n_at_risk": 61
+          }
+        }
+      },
+      "CRC_KRAS_BRAF_WT": {
+        "n": 330,
+        "deaths": 213,
+        "median_os": 14.5,
+        "median_ci_lo": 11.38,
+        "median_ci_hi": 17.73,
+        "horizons": {
+          "3": {
+            "surv": 0.8142,
+            "ci_lo": 0.7673,
+            "ci_hi": 0.8526,
+            "n_at_risk": 259
+          },
+          "6": {
+            "surv": 0.6995,
+            "ci_lo": 0.6459,
+            "ci_hi": 0.7467,
+            "n_at_risk": 213
+          },
+          "12": {
+            "surv": 0.5385,
+            "ci_lo": 0.4808,
+            "ci_hi": 0.5926,
+            "n_at_risk": 150
+          },
+          "24": {
+            "surv": 0.3883,
+            "ci_lo": 0.3308,
+            "ci_hi": 0.4454,
+            "n_at_risk": 85
+          }
+        }
+      },
+      "NSCLC_ALK_ROS1_RET": {
+        "n": 176,
+        "deaths": 94,
+        "median_os": 38.7,
+        "median_ci_lo": 29.17,
+        "median_ci_hi": 50.96,
+        "horizons": {
+          "3": {
+            "surv": 0.9146,
+            "ci_lo": 0.8623,
+            "ci_hi": 0.9476,
+            "n_at_risk": 159
+          },
+          "6": {
+            "surv": 0.8792,
+            "ci_lo": 0.8207,
+            "ci_hi": 0.9195,
+            "n_at_risk": 148
+          },
+          "12": {
+            "surv": 0.7889,
+            "ci_lo": 0.7195,
+            "ci_hi": 0.843,
+            "n_at_risk": 129
+          },
+          "24": {
+            "surv": 0.6354,
+            "ci_lo": 0.5563,
+            "ci_hi": 0.7043,
+            "n_at_risk": 91
+          }
+        }
+      },
+      "NSCLC_EGFR_Act": {
+        "n": 583,
+        "deaths": 383,
+        "median_os": 25.12,
+        "median_ci_lo": 20.75,
+        "median_ci_hi": 27.36,
+        "horizons": {
+          "3": {
+            "surv": 0.9133,
+            "ci_lo": 0.8872,
+            "ci_hi": 0.9336,
+            "n_at_risk": 517
+          },
+          "6": {
+            "surv": 0.8415,
+            "ci_lo": 0.8087,
+            "ci_hi": 0.8691,
+            "n_at_risk": 463
+          },
+          "12": {
+            "surv": 0.6901,
+            "ci_lo": 0.6495,
+            "ci_hi": 0.727,
+            "n_at_risk": 355
+          },
+          "24": {
+            "surv": 0.5055,
+            "ci_lo": 0.4612,
+            "ci_hi": 0.5481,
+            "n_at_risk": 222
+          }
+        }
+      },
+      "NSCLC_KRAS_STK11wt": {
+        "n": 390,
+        "deaths": 253,
+        "median_os": 14.6,
+        "median_ci_lo": 12.34,
+        "median_ci_hi": 18.35,
+        "horizons": {
+          "3": {
+            "surv": 0.8299,
+            "ci_lo": 0.7883,
+            "ci_hi": 0.8641,
+            "n_at_risk": 309
+          },
+          "6": {
+            "surv": 0.7314,
+            "ci_lo": 0.6835,
+            "ci_hi": 0.7734,
+            "n_at_risk": 260
+          },
+          "12": {
+            "surv": 0.5634,
+            "ci_lo": 0.5103,
+            "ci_hi": 0.6129,
+            "n_at_risk": 187
+          },
+          "24": {
+            "surv": 0.3922,
+            "ci_lo": 0.3397,
+            "ci_hi": 0.4443,
+            "n_at_risk": 108
+          }
+        }
+      },
+      "NSCLC_Other_WT": {
+        "n": 740,
+        "deaths": 542,
+        "median_os": 11.94,
+        "median_ci_lo": 10.55,
+        "median_ci_hi": 14.28,
+        "horizons": {
+          "3": {
+            "surv": 0.8043,
+            "ci_lo": 0.7736,
+            "ci_hi": 0.8312,
+            "n_at_risk": 579
+          },
+          "6": {
+            "surv": 0.6692,
+            "ci_lo": 0.6336,
+            "ci_hi": 0.7023,
+            "n_at_risk": 469
+          },
+          "12": {
+            "surv": 0.4982,
+            "ci_lo": 0.4605,
+            "ci_hi": 0.5347,
+            "n_at_risk": 326
+          },
+          "24": {
+            "surv": 0.342,
+            "ci_lo": 0.3056,
+            "ci_hi": 0.3786,
+            "n_at_risk": 190
+          }
+        }
+      },
+      "NSCLC_STK11_KEAP1": {
+        "n": 479,
+        "deaths": 371,
+        "median_os": 7.66,
+        "median_ci_lo": 6.54,
+        "median_ci_hi": 8.81,
+        "horizons": {
+          "3": {
+            "surv": 0.7315,
+            "ci_lo": 0.6891,
+            "ci_hi": 0.7691,
+            "n_at_risk": 341
+          },
+          "6": {
+            "surv": 0.5647,
+            "ci_lo": 0.5185,
+            "ci_hi": 0.6083,
+            "n_at_risk": 259
+          },
+          "12": {
+            "surv": 0.3648,
+            "ci_lo": 0.3205,
+            "ci_hi": 0.4092,
+            "n_at_risk": 155
+          },
+          "24": {
+            "surv": 0.2458,
+            "ci_lo": 0.2055,
+            "ci_hi": 0.2881,
+            "n_at_risk": 84
+          }
+        }
+      },
+      "Pancreas_KRAS_Mut": {
+        "n": 336,
+        "deaths": 290,
+        "median_os": 4.54,
+        "median_ci_lo": 3.72,
+        "median_ci_hi": 5.52,
+        "horizons": {
+          "3": {
+            "surv": 0.6054,
+            "ci_lo": 0.5503,
+            "ci_hi": 0.6559,
+            "n_at_risk": 195
+          },
+          "6": {
+            "surv": 0.4323,
+            "ci_lo": 0.3778,
+            "ci_hi": 0.4856,
+            "n_at_risk": 135
+          },
+          "12": {
+            "surv": 0.2289,
+            "ci_lo": 0.1836,
+            "ci_hi": 0.2773,
+            "n_at_risk": 65
+          },
+          "24": {
+            "surv": 0.0888,
+            "ci_lo": 0.0572,
+            "ci_hi": 0.1289,
+            "n_at_risk": 17
+          }
+        }
+      },
+      "Pancreas_KRAS_WT": {
+        "n": 83,
+        "deaths": 56,
+        "median_os": 15.68,
+        "median_ci_lo": 10.98,
+        "median_ci_hi": 20.92,
+        "horizons": {
+          "3": {
+            "surv": 0.7903,
+            "ci_lo": 0.6843,
+            "ci_hi": 0.8642,
+            "n_at_risk": 60
+          },
+          "6": {
+            "surv": 0.7362,
+            "ci_lo": 0.6241,
+            "ci_hi": 0.8196,
+            "n_at_risk": 52
+          },
+          "12": {
+            "surv": 0.5946,
+            "ci_lo": 0.4747,
+            "ci_hi": 0.6959,
+            "n_at_risk": 41
+          },
+          "24": {
+            "surv": 0.3319,
+            "ci_lo": 0.218,
+            "ci_hi": 0.45,
+            "n_at_risk": 17
+          }
+        }
+      },
+      "Prostate_AR_RB1_or_MultiTSG": {
+        "n": 122,
+        "deaths": 86,
+        "median_os": 22.49,
+        "median_ci_lo": 14.53,
+        "median_ci_hi": 29.19,
+        "horizons": {
+          "3": {
+            "surv": 0.9091,
+            "ci_lo": 0.8419,
+            "ci_hi": 0.9486,
+            "n_at_risk": 109
+          },
+          "6": {
+            "surv": 0.8499,
+            "ci_lo": 0.7723,
+            "ci_hi": 0.9027,
+            "n_at_risk": 99
+          },
+          "12": {
+            "surv": 0.6557,
+            "ci_lo": 0.5613,
+            "ci_hi": 0.7346,
+            "n_at_risk": 72
+          },
+          "24": {
+            "surv": 0.4821,
+            "ci_lo": 0.3855,
+            "ci_hi": 0.5722,
+            "n_at_risk": 46
+          }
+        }
+      },
+      "Prostate_Single_TP53_or_PTEN": {
+        "n": 146,
+        "deaths": 54,
+        "median_os": 62.14,
+        "median_ci_lo": 37.22,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9722,
+            "ci_lo": 0.9277,
+            "ci_hi": 0.9895,
+            "n_at_risk": 140
+          },
+          "6": {
+            "surv": 0.9164,
+            "ci_lo": 0.8574,
+            "ci_hi": 0.9516,
+            "n_at_risk": 129
+          },
+          "12": {
+            "surv": 0.8342,
+            "ci_lo": 0.7609,
+            "ci_hi": 0.8867,
+            "n_at_risk": 108
+          },
+          "24": {
+            "surv": 0.7173,
+            "ci_lo": 0.6305,
+            "ci_hi": 0.7871,
+            "n_at_risk": 77
+          }
+        }
+      },
+      "Prostate_TSG_Intact_AR_WT": {
+        "n": 307,
+        "deaths": 85,
+        "median_os": 77.56,
+        "median_ci_lo": 60.08,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9767,
+            "ci_lo": 0.9517,
+            "ci_hi": 0.9888,
+            "n_at_risk": 290
+          },
+          "6": {
+            "surv": 0.9493,
+            "ci_lo": 0.9173,
+            "ci_hi": 0.9691,
+            "n_at_risk": 271
+          },
+          "12": {
+            "surv": 0.9083,
+            "ci_lo": 0.8681,
+            "ci_hi": 0.9367,
+            "n_at_risk": 225
+          },
+          "24": {
+            "surv": 0.8099,
+            "ci_lo": 0.7548,
+            "ci_hi": 0.8538,
+            "n_at_risk": 160
+          }
+        }
+      }
+    },
+    "subtype_rank_12m": [
+      "Prostate_TSG_Intact_AR_WT",
+      "Breast_HRpos_HER2pos",
+      "Breast_HRpos_HER2neg_TP53wt",
+      "Prostate_Single_TP53_or_PTEN",
+      "NSCLC_ALK_ROS1_RET",
+      "Breast_HRneg_HER2pos",
+      "NSCLC_EGFR_Act",
+      "Prostate_AR_RB1_or_MultiTSG",
+      "Breast_HRpos_HER2neg_TP53mut",
+      "Pancreas_KRAS_WT",
+      "NSCLC_KRAS_STK11wt",
+      "CRC_KRAS_BRAF_WT",
+      "NSCLC_Other_WT",
+      "CRC_BRAF",
+      "Breast_TNBC",
+      "CRC_KRAS",
+      "NSCLC_STK11_KEAP1",
+      "Pancreas_KRAS_Mut"
+    ],
+    "legacy_tier_counts": {
+      "Poor": 3371,
+      "Favorable": 1115,
+      "Intermediate": 906
+    },
+    "legacy_tier_survival": {
+      "Favorable": {
+        "n": 1115,
+        "deaths": 489,
+        "median_os": 48.07,
+        "median_ci_lo": 43.2,
+        "median_ci_hi": 54.44,
+        "horizons": {
+          "3": {
+            "surv": 0.9662,
+            "ci_lo": 0.9536,
+            "ci_hi": 0.9754,
+            "n_at_risk": 1046
+          },
+          "6": {
+            "surv": 0.9261,
+            "ci_lo": 0.9088,
+            "ci_hi": 0.9402,
+            "n_at_risk": 980
+          },
+          "12": {
+            "surv": 0.8506,
+            "ci_lo": 0.8275,
+            "ci_hi": 0.8708,
+            "n_at_risk": 833
+          },
+          "24": {
+            "surv": 0.7038,
+            "ci_lo": 0.6737,
+            "ci_hi": 0.7316,
+            "n_at_risk": 588
+          }
+        },
+        "n_score_median": 10
+      },
+      "Intermediate": {
+        "n": 906,
+        "deaths": 563,
+        "median_os": 19.79,
+        "median_ci_lo": 16.6,
+        "median_ci_hi": 21.61,
+        "horizons": {
+          "3": {
+            "surv": 0.864,
+            "ci_lo": 0.8397,
+            "ci_hi": 0.8849,
+            "n_at_risk": 759
+          },
+          "6": {
+            "surv": 0.7583,
+            "ci_lo": 0.7286,
+            "ci_hi": 0.7853,
+            "n_at_risk": 651
+          },
+          "12": {
+            "surv": 0.6174,
+            "ci_lo": 0.5838,
+            "ci_hi": 0.649,
+            "n_at_risk": 484
+          },
+          "24": {
+            "surv": 0.4371,
+            "ci_lo": 0.4017,
+            "ci_hi": 0.472,
+            "n_at_risk": 276
+          }
+        },
+        "n_score_median": 7
+      },
+      "Poor": {
+        "n": 3371,
+        "deaths": 2458,
+        "median_os": 11.48,
+        "median_ci_lo": 10.69,
+        "median_ci_hi": 12.21,
+        "horizons": {
+          "3": {
+            "surv": 0.7889,
+            "ci_lo": 0.7746,
+            "ci_hi": 0.8024,
+            "n_at_risk": 2572
+          },
+          "6": {
+            "surv": 0.6637,
+            "ci_lo": 0.6473,
+            "ci_hi": 0.6797,
+            "n_at_risk": 2096
+          },
+          "12": {
+            "surv": 0.4871,
+            "ci_lo": 0.4696,
+            "ci_hi": 0.5045,
+            "n_at_risk": 1434
+          },
+          "24": {
+            "surv": 0.3296,
+            "ci_lo": 0.3126,
+            "ci_hi": 0.3467,
+            "n_at_risk": 810
+          }
+        },
+        "n_score_median": 3
+      }
+    },
+    "model2_tier_survival": {
+      "Tier1": {
+        "n": 1390,
+        "deaths": 540,
+        "median_os": 58.06,
+        "median_ci_lo": 51.65,
+        "median_ci_hi": 65.53,
+        "horizons": {
+          "3": {
+            "surv": 0.981,
+            "ci_lo": 0.9722,
+            "ci_hi": 0.987,
+            "n_at_risk": 1329
+          },
+          "6": {
+            "surv": 0.9452,
+            "ci_lo": 0.9317,
+            "ci_hi": 0.9562,
+            "n_at_risk": 1256
+          },
+          "12": {
+            "surv": 0.8907,
+            "ci_lo": 0.8725,
+            "ci_hi": 0.9064,
+            "n_at_risk": 1092
+          },
+          "24": {
+            "surv": 0.7633,
+            "ci_lo": 0.738,
+            "ci_hi": 0.7865,
+            "n_at_risk": 779
+          }
+        }
+      },
+      "Tier2": {
+        "n": 2169,
+        "deaths": 1425,
+        "median_os": 19.76,
+        "median_ci_lo": 18.12,
+        "median_ci_hi": 20.75,
+        "horizons": {
+          "3": {
+            "surv": 0.8953,
+            "ci_lo": 0.8815,
+            "ci_hi": 0.9076,
+            "n_at_risk": 1875
+          },
+          "6": {
+            "surv": 0.7955,
+            "ci_lo": 0.7776,
+            "ci_hi": 0.8122,
+            "n_at_risk": 1613
+          },
+          "12": {
+            "surv": 0.623,
+            "ci_lo": 0.6015,
+            "ci_hi": 0.6438,
+            "n_at_risk": 1176
+          },
+          "24": {
+            "surv": 0.4354,
+            "ci_lo": 0.4128,
+            "ci_hi": 0.4579,
+            "n_at_risk": 700
+          }
+        }
+      },
+      "Tier3": {
+        "n": 1269,
+        "deaths": 1037,
+        "median_os": 7.67,
+        "median_ci_lo": 6.98,
+        "median_ci_hi": 8.58,
+        "horizons": {
+          "3": {
+            "surv": 0.7355,
+            "ci_lo": 0.7101,
+            "ci_hi": 0.759,
+            "n_at_risk": 905
+          },
+          "6": {
+            "surv": 0.5698,
+            "ci_lo": 0.5416,
+            "ci_hi": 0.597,
+            "n_at_risk": 679
+          },
+          "12": {
+            "surv": 0.3627,
+            "ci_lo": 0.3352,
+            "ci_hi": 0.3901,
+            "n_at_risk": 400
+          },
+          "24": {
+            "surv": 0.1955,
+            "ci_lo": 0.1723,
+            "ci_hi": 0.2199,
+            "n_at_risk": 171
+          }
+        }
+      },
+      "Tier4": {
+        "n": 564,
+        "deaths": 508,
+        "median_os": 2.99,
+        "median_ci_lo": 2.55,
+        "median_ci_hi": 3.55,
+        "horizons": {
+          "3": {
+            "surv": 0.4962,
+            "ci_lo": 0.4537,
+            "ci_hi": 0.5371,
+            "n_at_risk": 268
+          },
+          "6": {
+            "surv": 0.3419,
+            "ci_lo": 0.3022,
+            "ci_hi": 0.3819,
+            "n_at_risk": 179
+          },
+          "12": {
+            "surv": 0.1687,
+            "ci_lo": 0.1377,
+            "ci_hi": 0.2023,
+            "n_at_risk": 83
+          },
+          "24": {
+            "surv": 0.0601,
+            "ci_lo": 0.0408,
+            "ci_hi": 0.0845,
+            "n_at_risk": 24
+          }
+        }
+      }
+    },
+    "mis_triage": {
+      "nsclc_actionable_n": 759,
+      "nsclc_actionable_in_poor_n": 754,
+      "nsclc_actionable_in_poor_pct": 99.3,
+      "nsclc_actionable_poor_survival": {
+        "n": 754,
+        "deaths": 474,
+        "survival": {
+          "n": 754,
+          "deaths": 474,
+          "median_os": 26.8,
+          "median_ci_lo": 23.79,
+          "median_ci_hi": 29.33,
+          "horizons": {
+            "3": {
+              "surv": 0.913,
+              "ci_lo": 0.8904,
+              "ci_hi": 0.9311,
+              "n_at_risk": 671
+            },
+            "6": {
+              "surv": 0.8493,
+              "ci_lo": 0.8213,
+              "ci_hi": 0.8732,
+              "n_at_risk": 606
+            },
+            "12": {
+              "surv": 0.7114,
+              "ci_lo": 0.6766,
+              "ci_hi": 0.7432,
+              "n_at_risk": 479
+            },
+            "24": {
+              "surv": 0.5368,
+              "ci_lo": 0.4981,
+              "ci_hi": 0.5738,
+              "n_at_risk": 311
+            }
+          }
+        }
+      },
+      "tnbc_n": 270,
+      "tnbc_in_favorable_n": 122,
+      "tnbc_in_favorable_pct": 45.2,
+      "tnbc_favorable_survival": {
+        "n": 122,
+        "deaths": 73,
+        "survival": {
+          "n": 122,
+          "deaths": 73,
+          "median_os": 16.94,
+          "median_ci_lo": 10.49,
+          "median_ci_hi": 23.74,
+          "horizons": {
+            "3": {
+              "surv": 0.8642,
+              "ci_lo": 0.7879,
+              "ci_hi": 0.9146,
+              "n_at_risk": 99
+            },
+            "6": {
+              "surv": 0.7502,
+              "ci_lo": 0.6607,
+              "ci_hi": 0.8192,
+              "n_at_risk": 83
+            },
+            "12": {
+              "surv": 0.5619,
+              "ci_lo": 0.4641,
+              "ci_hi": 0.6487,
+              "n_at_risk": 57
+            },
+            "24": {
+              "surv": 0.4042,
+              "ci_lo": 0.3069,
+              "ci_hi": 0.4992,
+              "n_at_risk": 33
+            }
+          }
+        }
+      },
+      "prostate_aggressive_n": 122,
+      "prostate_aggressive_in_favorable_n": 88,
+      "prostate_aggressive_in_favorable_pct": 72.1,
+      "prostate_aggressive_favorable_survival": {
+        "n": 88,
+        "deaths": 58,
+        "survival": {
+          "n": 88,
+          "deaths": 58,
+          "median_os": 26.6,
+          "median_ci_lo": 19.3,
+          "median_ci_hi": 36.82,
+          "horizons": {
+            "3": {
+              "surv": 0.9541,
+              "ci_lo": 0.8824,
+              "ci_hi": 0.9825,
+              "n_at_risk": 83
+            },
+            "6": {
+              "surv": 0.9072,
+              "ci_lo": 0.8228,
+              "ci_hi": 0.9525,
+              "n_at_risk": 76
+            },
+            "12": {
+              "surv": 0.7496,
+              "ci_lo": 0.642,
+              "ci_hi": 0.829,
+              "n_at_risk": 61
+            },
+            "24": {
+              "surv": 0.5647,
+              "ci_lo": 0.448,
+              "ci_hi": 0.6659,
+              "n_at_risk": 39
+            }
+          }
+        }
+      }
+    }
+  },
+  "sequencing": {
+    "n": 6297,
+    "deaths": 3921,
+    "c_index_model1": 0.6882,
+    "c_index_model2": 0.7169,
+    "delta_c": 0.0287,
+    "calibration_slope": {
+      "model1": {
+        "slope": 0.9945,
+        "ci_lo": 0.9406,
+        "ci_hi": 1.0484,
+        "p": 3.232772748669793e-286
+      },
+      "model2": {
+        "slope": 0.9755,
+        "ci_lo": 0.93,
+        "ci_hi": 1.0209,
+        "p": 0.0
+      }
+    },
+    "horizons": {
+      "6": {
+        "km_survival": 0.826,
+        "model1": {
+          "horizon_months": 6,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.826,
+          "pred_surv_mean": 0.823,
+          "oe_surv_ratio": 1.0036,
+          "oe_mort_ratio": 0.9835,
+          "td_auc": 0.7687,
+          "brier": 0.1247,
+          "brier_null": 0.1437,
+          "ipa": 0.1325,
+          "ici": 0.0279,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 630,
+              "pred_surv": 0.5518,
+              "obs_surv": 0.5317,
+              "obs_lo": 0.4915,
+              "obs_hi": 0.5703
+            },
+            {
+              "decile": 2,
+              "n": 631,
+              "pred_surv": 0.6942,
+              "obs_surv": 0.6733,
+              "obs_lo": 0.6349,
+              "obs_hi": 0.7087
+            },
+            {
+              "decile": 3,
+              "n": 628,
+              "pred_surv": 0.7623,
+              "obs_surv": 0.7363,
+              "obs_lo": 0.6997,
+              "obs_hi": 0.7693
+            },
+            {
+              "decile": 4,
+              "n": 630,
+              "pred_surv": 0.8107,
+              "obs_surv": 0.781,
+              "obs_lo": 0.7463,
+              "obs_hi": 0.8115
+            },
+            {
+              "decile": 5,
+              "n": 632,
+              "pred_surv": 0.8482,
+              "obs_surv": 0.8581,
+              "obs_lo": 0.8281,
+              "obs_hi": 0.8833
+            },
+            {
+              "decile": 6,
+              "n": 634,
+              "pred_surv": 0.8772,
+              "obs_surv": 0.8476,
+              "obs_lo": 0.8169,
+              "obs_hi": 0.8735
+            },
+            {
+              "decile": 7,
+              "n": 624,
+              "pred_surv": 0.899,
+              "obs_surv": 0.9329,
+              "obs_lo": 0.91,
+              "obs_hi": 0.9501
+            },
+            {
+              "decile": 8,
+              "n": 628,
+              "pred_surv": 0.9169,
+              "obs_surv": 0.9452,
+              "obs_lo": 0.9241,
+              "obs_hi": 0.9605
+            },
+            {
+              "decile": 9,
+              "n": 645,
+              "pred_surv": 0.9288,
+              "obs_surv": 0.9733,
+              "obs_lo": 0.9574,
+              "obs_hi": 0.9833
+            },
+            {
+              "decile": 10,
+              "n": 615,
+              "pred_surv": 0.9423,
+              "obs_surv": 0.9785,
+              "obs_lo": 0.9633,
+              "obs_hi": 0.9875
+            }
+          ],
+          "calibration_in_the_large_diff": 0.003,
+          "calibration_intercept_logit": 0.0207
+        },
+        "model2": {
+          "horizon_months": 6,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.826,
+          "pred_surv_mean": 0.8214,
+          "oe_surv_ratio": 1.0055,
+          "oe_mort_ratio": 0.9746,
+          "td_auc": 0.7984,
+          "brier": 0.1184,
+          "brier_null": 0.1437,
+          "ipa": 0.1763,
+          "ici": 0.0275,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 630,
+              "pred_surv": 0.5049,
+              "obs_surv": 0.4735,
+              "obs_lo": 0.4336,
+              "obs_hi": 0.5123
+            },
+            {
+              "decile": 2,
+              "n": 630,
+              "pred_surv": 0.6802,
+              "obs_surv": 0.6448,
+              "obs_lo": 0.6054,
+              "obs_hi": 0.6813
+            },
+            {
+              "decile": 3,
+              "n": 629,
+              "pred_surv": 0.758,
+              "obs_surv": 0.7491,
+              "obs_lo": 0.7131,
+              "obs_hi": 0.7813
+            },
+            {
+              "decile": 4,
+              "n": 632,
+              "pred_surv": 0.8092,
+              "obs_surv": 0.7811,
+              "obs_lo": 0.7465,
+              "obs_hi": 0.8115
+            },
+            {
+              "decile": 5,
+              "n": 628,
+              "pred_surv": 0.8479,
+              "obs_surv": 0.8795,
+              "obs_lo": 0.851,
+              "obs_hi": 0.9028
+            },
+            {
+              "decile": 6,
+              "n": 630,
+              "pred_surv": 0.8779,
+              "obs_surv": 0.8646,
+              "obs_lo": 0.8349,
+              "obs_hi": 0.8893
+            },
+            {
+              "decile": 7,
+              "n": 629,
+              "pred_surv": 0.9042,
+              "obs_surv": 0.9354,
+              "obs_lo": 0.913,
+              "obs_hi": 0.9522
+            },
+            {
+              "decile": 8,
+              "n": 631,
+              "pred_surv": 0.9266,
+              "obs_surv": 0.9646,
+              "obs_lo": 0.9467,
+              "obs_hi": 0.9766
+            },
+            {
+              "decile": 9,
+              "n": 641,
+              "pred_surv": 0.9456,
+              "obs_surv": 0.9716,
+              "obs_lo": 0.9553,
+              "obs_hi": 0.982
+            },
+            {
+              "decile": 10,
+              "n": 617,
+              "pred_surv": 0.9604,
+              "obs_surv": 0.9918,
+              "obs_lo": 0.9804,
+              "obs_hi": 0.9966
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0046,
+          "calibration_intercept_logit": 0.0317
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "12": {
+        "km_survival": 0.7039,
+        "model1": {
+          "horizon_months": 12,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.7039,
+          "pred_surv_mean": 0.6996,
+          "oe_surv_ratio": 1.0062,
+          "oe_mort_ratio": 0.9856,
+          "td_auc": 0.7458,
+          "brier": 0.1776,
+          "brier_null": 0.2084,
+          "ipa": 0.1477,
+          "ici": 0.0355,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 630,
+              "pred_surv": 0.3485,
+              "obs_surv": 0.3658,
+              "obs_lo": 0.3273,
+              "obs_hi": 0.4044
+            },
+            {
+              "decile": 2,
+              "n": 631,
+              "pred_surv": 0.5112,
+              "obs_surv": 0.5135,
+              "obs_lo": 0.4732,
+              "obs_hi": 0.5523
+            },
+            {
+              "decile": 3,
+              "n": 628,
+              "pred_surv": 0.6025,
+              "obs_surv": 0.577,
+              "obs_lo": 0.5366,
+              "obs_hi": 0.6152
+            },
+            {
+              "decile": 4,
+              "n": 630,
+              "pred_surv": 0.6668,
+              "obs_surv": 0.62,
+              "obs_lo": 0.5801,
+              "obs_hi": 0.6573
+            },
+            {
+              "decile": 5,
+              "n": 636,
+              "pred_surv": 0.7246,
+              "obs_surv": 0.6781,
+              "obs_lo": 0.6396,
+              "obs_hi": 0.7135
+            },
+            {
+              "decile": 6,
+              "n": 624,
+              "pred_surv": 0.7656,
+              "obs_surv": 0.7265,
+              "obs_lo": 0.6891,
+              "obs_hi": 0.7602
+            },
+            {
+              "decile": 7,
+              "n": 629,
+              "pred_surv": 0.8025,
+              "obs_surv": 0.836,
+              "obs_lo": 0.8039,
+              "obs_hi": 0.8632
+            },
+            {
+              "decile": 8,
+              "n": 645,
+              "pred_surv": 0.8357,
+              "obs_surv": 0.8579,
+              "obs_lo": 0.828,
+              "obs_hi": 0.883
+            },
+            {
+              "decile": 9,
+              "n": 617,
+              "pred_surv": 0.8576,
+              "obs_surv": 0.9148,
+              "obs_lo": 0.8891,
+              "obs_hi": 0.9348
+            },
+            {
+              "decile": 10,
+              "n": 627,
+              "pred_surv": 0.8823,
+              "obs_surv": 0.9473,
+              "obs_lo": 0.9263,
+              "obs_hi": 0.9624
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0043,
+          "calibration_intercept_logit": 0.0205
+        },
+        "model2": {
+          "horizon_months": 12,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.7039,
+          "pred_surv_mean": 0.6967,
+          "oe_surv_ratio": 1.0104,
+          "oe_mort_ratio": 0.9762,
+          "td_auc": 0.7807,
+          "brier": 0.1663,
+          "brier_null": 0.2084,
+          "ipa": 0.2021,
+          "ici": 0.0302,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 630,
+              "pred_surv": 0.29,
+              "obs_surv": 0.3106,
+              "obs_lo": 0.2739,
+              "obs_hi": 0.3479
+            },
+            {
+              "decile": 2,
+              "n": 630,
+              "pred_surv": 0.4816,
+              "obs_surv": 0.4415,
+              "obs_lo": 0.4013,
+              "obs_hi": 0.4809
+            },
+            {
+              "decile": 3,
+              "n": 629,
+              "pred_surv": 0.5857,
+              "obs_surv": 0.5739,
+              "obs_lo": 0.5337,
+              "obs_hi": 0.6119
+            },
+            {
+              "decile": 4,
+              "n": 630,
+              "pred_surv": 0.6589,
+              "obs_surv": 0.5913,
+              "obs_lo": 0.5512,
+              "obs_hi": 0.6291
+            },
+            {
+              "decile": 5,
+              "n": 630,
+              "pred_surv": 0.7182,
+              "obs_surv": 0.7194,
+              "obs_lo": 0.6816,
+              "obs_hi": 0.7536
+            },
+            {
+              "decile": 6,
+              "n": 629,
+              "pred_surv": 0.7659,
+              "obs_surv": 0.784,
+              "obs_lo": 0.7488,
+              "obs_hi": 0.8148
+            },
+            {
+              "decile": 7,
+              "n": 631,
+              "pred_surv": 0.8105,
+              "obs_surv": 0.8344,
+              "obs_lo": 0.8026,
+              "obs_hi": 0.8615
+            },
+            {
+              "decile": 8,
+              "n": 628,
+              "pred_surv": 0.8517,
+              "obs_surv": 0.8925,
+              "obs_lo": 0.865,
+              "obs_hi": 0.9147
+            },
+            {
+              "decile": 9,
+              "n": 631,
+              "pred_surv": 0.8873,
+              "obs_surv": 0.9202,
+              "obs_lo": 0.8957,
+              "obs_hi": 0.9391
+            },
+            {
+              "decile": 10,
+              "n": 629,
+              "pred_surv": 0.9172,
+              "obs_surv": 0.9619,
+              "obs_lo": 0.9431,
+              "obs_hi": 0.9745
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0072,
+          "calibration_intercept_logit": 0.0343
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      },
+      "24": {
+        "km_survival": 0.5308,
+        "model1": {
+          "horizon_months": 24,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.5308,
+          "pred_surv_mean": 0.527,
+          "oe_surv_ratio": 1.0072,
+          "oe_mort_ratio": 0.992,
+          "td_auc": 0.7268,
+          "brier": 0.2124,
+          "brier_null": 0.2491,
+          "ipa": 0.1473,
+          "ici": 0.0443,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 633,
+              "pred_surv": 0.1656,
+              "obs_surv": 0.216,
+              "obs_lo": 0.1833,
+              "obs_hi": 0.2506
+            },
+            {
+              "decile": 2,
+              "n": 627,
+              "pred_surv": 0.3036,
+              "obs_surv": 0.3481,
+              "obs_lo": 0.3089,
+              "obs_hi": 0.3875
+            },
+            {
+              "decile": 3,
+              "n": 629,
+              "pred_surv": 0.3948,
+              "obs_surv": 0.3269,
+              "obs_lo": 0.2885,
+              "obs_hi": 0.3658
+            },
+            {
+              "decile": 4,
+              "n": 632,
+              "pred_surv": 0.4689,
+              "obs_surv": 0.4219,
+              "obs_lo": 0.3814,
+              "obs_hi": 0.4619
+            },
+            {
+              "decile": 5,
+              "n": 630,
+              "pred_surv": 0.5376,
+              "obs_surv": 0.488,
+              "obs_lo": 0.4463,
+              "obs_hi": 0.5284
+            },
+            {
+              "decile": 6,
+              "n": 627,
+              "pred_surv": 0.5845,
+              "obs_surv": 0.5528,
+              "obs_lo": 0.5111,
+              "obs_hi": 0.5924
+            },
+            {
+              "decile": 7,
+              "n": 640,
+              "pred_surv": 0.6393,
+              "obs_surv": 0.6348,
+              "obs_lo": 0.5938,
+              "obs_hi": 0.6728
+            },
+            {
+              "decile": 8,
+              "n": 619,
+              "pred_surv": 0.6874,
+              "obs_surv": 0.7038,
+              "obs_lo": 0.6638,
+              "obs_hi": 0.74
+            },
+            {
+              "decile": 9,
+              "n": 641,
+              "pred_surv": 0.7233,
+              "obs_surv": 0.7768,
+              "obs_lo": 0.7398,
+              "obs_hi": 0.8093
+            },
+            {
+              "decile": 10,
+              "n": 619,
+              "pred_surv": 0.7674,
+              "obs_surv": 0.8458,
+              "obs_lo": 0.8126,
+              "obs_hi": 0.8736
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0038,
+          "calibration_intercept_logit": 0.0153
+        },
+        "model2": {
+          "horizon_months": 24,
+          "n_eligible": 6297,
+          "obs_surv_lt_km": 0.5308,
+          "pred_surv_mean": 0.5227,
+          "oe_surv_ratio": 1.0155,
+          "oe_mort_ratio": 0.9831,
+          "td_auc": 0.7677,
+          "brier": 0.1969,
+          "brier_null": 0.2491,
+          "ipa": 0.2095,
+          "ici": 0.0411,
+          "calibration_deciles": [
+            {
+              "decile": 1,
+              "n": 630,
+              "pred_surv": 0.1124,
+              "obs_surv": 0.1612,
+              "obs_lo": 0.1316,
+              "obs_hi": 0.1935
+            },
+            {
+              "decile": 2,
+              "n": 630,
+              "pred_surv": 0.258,
+              "obs_surv": 0.2815,
+              "obs_lo": 0.2451,
+              "obs_hi": 0.3189
+            },
+            {
+              "decile": 3,
+              "n": 632,
+              "pred_surv": 0.3614,
+              "obs_surv": 0.3214,
+              "obs_lo": 0.2833,
+              "obs_hi": 0.36
+            },
+            {
+              "decile": 4,
+              "n": 627,
+              "pred_surv": 0.4434,
+              "obs_surv": 0.4016,
+              "obs_lo": 0.3614,
+              "obs_hi": 0.4414
+            },
+            {
+              "decile": 5,
+              "n": 630,
+              "pred_surv": 0.5171,
+              "obs_surv": 0.4775,
+              "obs_lo": 0.4355,
+              "obs_hi": 0.5182
+            },
+            {
+              "decile": 6,
+              "n": 629,
+              "pred_surv": 0.5814,
+              "obs_surv": 0.5331,
+              "obs_lo": 0.4901,
+              "obs_hi": 0.5742
+            },
+            {
+              "decile": 7,
+              "n": 632,
+              "pred_surv": 0.6453,
+              "obs_surv": 0.6775,
+              "obs_lo": 0.6376,
+              "obs_hi": 0.7141
+            },
+            {
+              "decile": 8,
+              "n": 627,
+              "pred_surv": 0.7106,
+              "obs_surv": 0.736,
+              "obs_lo": 0.6977,
+              "obs_hi": 0.7703
+            },
+            {
+              "decile": 9,
+              "n": 639,
+              "pred_surv": 0.7711,
+              "obs_surv": 0.8237,
+              "obs_lo": 0.7897,
+              "obs_hi": 0.8528
+            },
+            {
+              "decile": 10,
+              "n": 621,
+              "pred_surv": 0.8276,
+              "obs_surv": 0.886,
+              "obs_lo": 0.8563,
+              "obs_hi": 0.9099
+            }
+          ],
+          "calibration_in_the_large_diff": 0.0081,
+          "calibration_intercept_logit": 0.0325
+        },
+        "km_minus_ipcw_weighted_note": "Brier null uses the censoring-weighted event rate; km_survival is the Kaplan-Meier estimate on the same entry-zero cohort."
+      }
+    },
+    "reclassification_12m_50pct": {
+      "horizon": 12,
+      "cutoff": 0.5,
+      "nri_total": 0.0737,
+      "nri_survivors_upgraded": -0.0025,
+      "nri_nonsurvivors_downgraded": 0.0762,
+      "idi": 0.0494,
+      "n_upgraded": 218,
+      "pct_upgraded": 3.46,
+      "obs_surv_upgraded": 0.5947,
+      "n_downgraded": 372,
+      "pct_downgraded": 5.91,
+      "obs_surv_downgraded": 0.3763,
+      "n_total_reclassified": 590,
+      "pct_total_reclassified": 9.37
+    },
+    "decision_curve_12m": [
+      {
+        "threshold": 0.2,
+        "nb_model1": 0.62916,
+        "nb_model2": 0.62998,
+        "nb_treat_all": 0.62988,
+        "delta_nb": 0.00082,
+        "net_true_positives_per_100": 0.08,
+        "avoided_overtreatment_per_100": 0.33,
+        "selected_model2": 0.9809
+      },
+      {
+        "threshold": 0.25,
+        "nb_model1": 0.60397,
+        "nb_model2": 0.60701,
+        "nb_treat_all": 0.6052,
+        "delta_nb": 0.00304,
+        "net_true_positives_per_100": 0.3,
+        "avoided_overtreatment_per_100": 0.91,
+        "selected_model2": 0.969
+      },
+      {
+        "threshold": 0.3,
+        "nb_model1": 0.57782,
+        "nb_model2": 0.58039,
+        "nb_treat_all": 0.577,
+        "delta_nb": 0.00257,
+        "net_true_positives_per_100": 0.26,
+        "avoided_overtreatment_per_100": 0.6,
+        "selected_model2": 0.9532
+      },
+      {
+        "threshold": 0.35,
+        "nb_model1": 0.54603,
+        "nb_model2": 0.55309,
+        "nb_treat_all": 0.54447,
+        "delta_nb": 0.00706,
+        "net_true_positives_per_100": 0.71,
+        "avoided_overtreatment_per_100": 1.31,
+        "selected_model2": 0.9343
+      },
+      {
+        "threshold": 0.4,
+        "nb_model1": 0.51421,
+        "nb_model2": 0.52033,
+        "nb_treat_all": 0.5065,
+        "delta_nb": 0.00612,
+        "net_true_positives_per_100": 0.61,
+        "avoided_overtreatment_per_100": 0.92,
+        "selected_model2": 0.9088
+      },
+      {
+        "threshold": 0.45,
+        "nb_model1": 0.4764,
+        "nb_model2": 0.48515,
+        "nb_treat_all": 0.46164,
+        "delta_nb": 0.00875,
+        "net_true_positives_per_100": 0.88,
+        "avoided_overtreatment_per_100": 1.07,
+        "selected_model2": 0.8757
+      },
+      {
+        "threshold": 0.5,
+        "nb_model1": 0.43163,
+        "nb_model2": 0.45237,
+        "nb_treat_all": 0.4078,
+        "delta_nb": 0.02074,
+        "net_true_positives_per_100": 2.07,
+        "avoided_overtreatment_per_100": 2.07,
+        "selected_model2": 0.8366
+      },
+      {
+        "threshold": 0.55,
+        "nb_model1": 0.38938,
+        "nb_model2": 0.41874,
+        "nb_treat_all": 0.34201,
+        "delta_nb": 0.02936,
+        "net_true_positives_per_100": 2.94,
+        "avoided_overtreatment_per_100": 2.4,
+        "selected_model2": 0.7899
+      },
+      {
+        "threshold": 0.6,
+        "nb_model1": 0.3462,
+        "nb_model2": 0.37171,
+        "nb_treat_all": 0.25976,
+        "delta_nb": 0.02551,
+        "net_true_positives_per_100": 2.55,
+        "avoided_overtreatment_per_100": 1.7,
+        "selected_model2": 0.733
+      },
+      {
+        "threshold": 0.65,
+        "nb_model1": 0.29937,
+        "nb_model2": 0.3412,
+        "nb_treat_all": 0.15401,
+        "delta_nb": 0.04183,
+        "net_true_positives_per_100": 4.18,
+        "avoided_overtreatment_per_100": 2.25,
+        "selected_model2": 0.6644
+      },
+      {
+        "threshold": 0.7,
+        "nb_model1": 0.25461,
+        "nb_model2": 0.30753,
+        "nb_treat_all": 0.01301,
+        "delta_nb": 0.05292,
+        "net_true_positives_per_100": 5.29,
+        "avoided_overtreatment_per_100": 2.27,
+        "selected_model2": 0.5825
+      },
+      {
+        "threshold": 0.75,
+        "nb_model1": 0.2137,
+        "nb_model2": 0.25526,
+        "nb_treat_all": -0.18439,
+        "delta_nb": 0.04156,
+        "net_true_positives_per_100": 4.16,
+        "avoided_overtreatment_per_100": 1.39,
+        "selected_model2": 0.4844
+      },
+      {
+        "threshold": 0.8,
+        "nb_model1": 0.17232,
+        "nb_model2": 0.19894,
+        "nb_treat_all": -0.48049,
+        "delta_nb": 0.02662,
+        "net_true_positives_per_100": 2.66,
+        "avoided_overtreatment_per_100": 0.67,
+        "selected_model2": 0.3732
+      }
+    ],
+    "by_cancer": {
+      "Breast Cancer": {
+        "n": 2082,
+        "deaths": 1207,
+        "c_model1": 0.6596,
+        "c_model2": 0.7053,
+        "delta_c": 0.0457
+      },
+      "Colorectal Cancer": {
+        "n": 369,
+        "deaths": 246,
+        "c_model1": 0.6737,
+        "c_model2": 0.6758,
+        "delta_c": 0.0021
+      },
+      "Non-Small Cell Lung Cancer": {
+        "n": 2119,
+        "deaths": 1549,
+        "c_model1": 0.6184,
+        "c_model2": 0.6526,
+        "delta_c": 0.0342
+      },
+      "Pancreatic Cancer": {
+        "n": 169,
+        "deaths": 135,
+        "c_model1": 0.6379,
+        "c_model2": 0.6996,
+        "delta_c": 0.0617
+      },
+      "Prostate Cancer": {
+        "n": 1558,
+        "deaths": 784,
+        "c_model1": 0.7038,
+        "c_model2": 0.7349,
+        "delta_c": 0.0311
+      }
+    }
+  },
+  "sequencing_clinical": {
+    "subtype_survival": {
+      "Breast_HRneg_HER2pos": {
+        "n": 68,
+        "deaths": 29,
+        "median_os": 48.92,
+        "median_ci_lo": 30.05,
+        "median_ci_hi": null,
+        "horizons": {
+          "3": {
+            "surv": 0.9704,
+            "ci_lo": 0.8867,
+            "ci_hi": 0.9925,
+            "n_at_risk": 65
+          },
+          "6": {
+            "surv": 0.9552,
+            "ci_lo": 0.8675,
+            "ci_hi": 0.9853,
+            "n_at_risk": 63
+          },
+          "12": {
+            "surv": 0.8472,
+            "ci_lo": 0.7344,
+            "ci_hi": 0.9148,
+            "n_at_risk": 53
+          },
+          "24": {
+            "surv": 0.6745,
+            "ci_lo": 0.5408,
+            "ci_hi": 0.7771,
+            "n_at_risk": 38
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53mut": {
+        "n": 391,
+        "deaths": 286,
+        "median_os": 22.19,
+        "median_ci_lo": 19.17,
+        "median_ci_hi": 24.82,
+        "horizons": {
+          "3": {
+            "surv": 0.9562,
+            "ci_lo": 0.9305,
+            "ci_hi": 0.9725,
+            "n_at_risk": 367
+          },
+          "6": {
+            "surv": 0.8431,
+            "ci_lo": 0.8025,
+            "ci_hi": 0.8759,
+            "n_at_risk": 319
+          },
+          "12": {
+            "surv": 0.719,
+            "ci_lo": 0.6706,
+            "ci_hi": 0.7616,
+            "n_at_risk": 258
+          },
+          "24": {
+            "surv": 0.4557,
+            "ci_lo": 0.4026,
+            "ci_hi": 0.5072,
+            "n_at_risk": 144
+          }
+        }
+      },
+      "Breast_HRpos_HER2neg_TP53wt": {
+        "n": 1056,
+        "deaths": 569,
+        "median_os": 41.69,
+        "median_ci_lo": 38.5,
+        "median_ci_hi": 45.99,
+        "horizons": {
+          "3": {
+            "surv": 0.9713,
+            "ci_lo": 0.9592,
+            "ci_hi": 0.9799,
+            "n_at_risk": 1011
+          },
+          "6": {
+            "surv": 0.9336,
+            "ci_lo": 0.9167,
+            "ci_hi": 0.9472,
+            "n_at_risk": 961
+          },
+          "12": {
+            "surv": 0.8491,
+            "ci_lo": 0.8255,
+            "ci_hi": 0.8696,
+            "n_at_risk": 827
+          },
+          "24": {
+            "surv": 0.6968,
+            "ci_lo": 0.6664,
+            "ci_hi": 0.725,
+            "n_at_risk": 594
+          }
+        }
+      },
+      "Breast_HRpos_HER2pos": {
+        "n": 254,
+        "deaths": 118,
+        "median_os": 60.85,
+        "median_ci_lo": 45.24,
+        "median_ci_hi": 75.68,
+        "horizons": {
+          "3": {
+            "surv": 0.9763,
+            "ci_lo": 0.948,
+            "ci_hi": 0.9893,
+            "n_at_risk": 247
+          },
+          "6": {
+            "surv": 0.9605,
+            "ci_lo": 0.9278,
+            "ci_hi": 0.9785,
+            "n_at_risk": 242
+          },
+          "12": {
+            "surv": 0.8883,
+            "ci_lo": 0.8423,
+            "ci_hi": 0.9215,
+            "n_at_risk": 218
+          },
+          "24": {
+            "surv": 0.7191,
+            "ci_lo": 0.6577,
+            "ci_hi": 0.7715,
+            "n_at_risk": 164
+          }
+        }
+      },
+      "Breast_TNBC": {
+        "n": 313,
+        "deaths": 205,
+        "median_os": 14.4,
+        "median_ci_lo": 11.57,
+        "median_ci_hi": 16.87,
+        "horizons": {
+          "3": {
+            "surv": 0.8382,
+            "ci_lo": 0.7916,
+            "ci_hi": 0.8752,
+            "n_at_risk": 249
+          },
+          "6": {
+            "surv": 0.7293,
+            "ci_lo": 0.675,
+            "ci_hi": 0.776,
+            "n_at_risk": 210
+          },
+          "12": {
+            "surv": 0.5448,
+            "ci_lo": 0.4851,
+            "ci_hi": 0.6005,
+            "n_at_risk": 142
+          },
+          "24": {
+            "surv": 0.3615,
+            "ci_lo": 0.3032,
+            "ci_hi": 0.42,
+            "n_at_risk": 77
+          }
+        }
+      },
+      "CRC_BRAF": {
+        "n": 35,
+        "deaths": 25,
+        "median_os": 18.87,
+        "median_ci_lo": 8.38,
+        "median_ci_hi": 25.64,
+        "horizons": {
+          "3": {
+            "surv": 0.8,
+            "ci_lo": 0.6258,
+            "ci_hi": 0.8992,
+            "n_at_risk": 28
+          },
+          "6": {
+            "surv": 0.7143,
+            "ci_lo": 0.5341,
+            "ci_hi": 0.8348,
+            "n_at_risk": 24
+          },
+          "12": {
+            "surv": 0.5522,
+            "ci_lo": 0.3682,
+            "ci_hi": 0.7026,
+            "n_at_risk": 15
+          },
+          "24": {
+            "surv": 0.4387,
+            "ci_lo": 0.26,
+            "ci_hi": 0.6041,
+            "n_at_risk": 10
+          }
+        }
+      },
+      "CRC_KRAS": {
+        "n": 163,
+        "deaths": 112,
+        "median_os": 20.12,
+        "median_ci_lo": 16.34,
+        "median_ci_hi": 24.79,
+        "horizons": {
+          "3": {
+            "surv": 0.9199,
+            "ci_lo": 0.866,
+            "ci_hi": 0.9527,
+            "n_at_risk": 149
+          },
+          "6": {
+            "surv": 0.8146,
+            "ci_lo": 0.7457,
+            "ci_hi": 0.8665,
+            "n_at_risk": 131
+          },
+          "12": {
+            "surv": 0.693,
+            "ci_lo": 0.6149,
+            "ci_hi": 0.7584,
+            "n_at_risk": 102
+          },
+          "24": {
+            "surv": 0.4431,
+            "ci_lo": 0.3603,
+            "ci_hi": 0.5226,
+            "n_at_risk": 57
+          }
+        }
+      },
+      "CRC_KRAS_BRAF_WT": {
+        "n": 171,
+        "deaths": 109,
+        "median_os": 24.3,
+        "median_ci_lo": 20.35,
+        "median_ci_hi": 32.68,
+        "horizons": {
+          "3": {
+            "surv": 0.9584,
+            "ci_lo": 0.9147,
+            "ci_hi": 0.9799,
+            "n_at_risk": 161
+          },
+          "6": {
+            "surv": 0.8627,
+            "ci_lo": 0.8006,
+            "ci_hi": 0.9065,
+            "n_at_risk": 144
+          },
+          "12": {
+            "surv": 0.7162,
+            "ci_lo": 0.6408,
+            "ci_hi": 0.7785,
+            "n_at_risk": 115
+          },
+          "24": {
+            "surv": 0.5209,
+            "ci_lo": 0.4393,
+            "ci_hi": 0.5963,
+            "n_at_risk": 67
+          }
+        }
+      },
+      "NSCLC_ALK_ROS1_RET": {
+        "n": 159,
+        "deaths": 99,
+        "median_os": 26.01,
+        "median_ci_lo": 21.34,
+        "median_ci_hi": 31.73,
+        "horizons": {
+          "3": {
+            "surv": 0.8665,
+            "ci_lo": 0.8026,
+            "ci_hi": 0.9108,
+            "n_at_risk": 134
+          },
+          "6": {
+            "surv": 0.7949,
+            "ci_lo": 0.7225,
+            "ci_hi": 0.8503,
+            "n_at_risk": 122
+          },
+          "12": {
+            "surv": 0.7025,
+            "ci_lo": 0.6235,
+            "ci_hi": 0.768,
+            "n_at_risk": 105
+          },
+          "24": {
+            "surv": 0.5346,
+            "ci_lo": 0.4509,
+            "ci_hi": 0.6111,
+            "n_at_risk": 71
+          }
+        }
+      },
+      "NSCLC_EGFR_Act": {
+        "n": 560,
+        "deaths": 371,
+        "median_os": 26.3,
+        "median_ci_lo": 22.72,
+        "median_ci_hi": 29.95,
+        "horizons": {
+          "3": {
+            "surv": 0.933,
+            "ci_lo": 0.9087,
+            "ci_hi": 0.951,
+            "n_at_risk": 512
+          },
+          "6": {
+            "surv": 0.8562,
+            "ci_lo": 0.824,
+            "ci_hi": 0.883,
+            "n_at_risk": 468
+          },
+          "12": {
+            "surv": 0.7136,
+            "ci_lo": 0.6734,
+            "ci_hi": 0.7498,
+            "n_at_risk": 367
+          },
+          "24": {
+            "surv": 0.5351,
+            "ci_lo": 0.4905,
+            "ci_hi": 0.5775,
+            "n_at_risk": 239
+          }
+        }
+      },
+      "NSCLC_KRAS_STK11wt": {
+        "n": 328,
+        "deaths": 245,
+        "median_os": 13.84,
+        "median_ci_lo": 11.67,
+        "median_ci_hi": 17.26,
+        "horizons": {
+          "3": {
+            "surv": 0.835,
+            "ci_lo": 0.7901,
+            "ci_hi": 0.871,
+            "n_at_risk": 273
+          },
+          "6": {
+            "surv": 0.7332,
+            "ci_lo": 0.6816,
+            "ci_hi": 0.7778,
+            "n_at_risk": 236
+          },
+          "12": {
+            "surv": 0.5445,
+            "ci_lo": 0.4884,
+            "ci_hi": 0.5971,
+            "n_at_risk": 168
+          },
+          "24": {
+            "surv": 0.3704,
+            "ci_lo": 0.3163,
+            "ci_hi": 0.4244,
+            "n_at_risk": 99
+          }
+        }
+      },
+      "NSCLC_Other_WT": {
+        "n": 625,
+        "deaths": 469,
+        "median_os": 13.81,
+        "median_ci_lo": 11.93,
+        "median_ci_hi": 15.55,
+        "horizons": {
+          "3": {
+            "surv": 0.8185,
+            "ci_lo": 0.7858,
+            "ci_hi": 0.8467,
+            "n_at_risk": 503
+          },
+          "6": {
+            "surv": 0.6943,
+            "ci_lo": 0.6562,
+            "ci_hi": 0.7291,
+            "n_at_risk": 422
+          },
+          "12": {
+            "surv": 0.5391,
+            "ci_lo": 0.4985,
+            "ci_hi": 0.5778,
+            "n_at_risk": 315
+          },
+          "24": {
+            "surv": 0.3445,
+            "ci_lo": 0.3057,
+            "ci_hi": 0.3836,
+            "n_at_risk": 172
+          }
+        }
+      },
+      "NSCLC_STK11_KEAP1": {
+        "n": 447,
+        "deaths": 365,
+        "median_os": 7.66,
+        "median_ci_lo": 6.35,
+        "median_ci_hi": 9.5,
+        "horizons": {
+          "3": {
+            "surv": 0.7059,
+            "ci_lo": 0.661,
+            "ci_hi": 0.746,
+            "n_at_risk": 310
+          },
+          "6": {
+            "surv": 0.5522,
+            "ci_lo": 0.5044,
+            "ci_hi": 0.5974,
+            "n_at_risk": 238
+          },
+          "12": {
+            "surv": 0.3713,
+            "ci_lo": 0.3258,
+            "ci_hi": 0.4168,
+            "n_at_risk": 153
+          },
+          "24": {
+            "surv": 0.245,
+            "ci_lo": 0.2049,
+            "ci_hi": 0.2872,
+            "n_at_risk": 94
+          }
+        }
+      },
+      "Pancreas_KRAS_Mut": {
+        "n": 127,
+        "deaths": 110,
+        "median_os": 8.05,
+        "median_ci_lo": 5.92,
+        "median_ci_hi": 11.11,
+        "horizons": {
+          "3": {
+            "surv": 0.7149,
+            "ci_lo": 0.6275,
+            "ci_hi": 0.7853,
+            "n_at_risk": 90
+          },
+          "6": {
+            "surv": 0.5878,
+            "ci_lo": 0.4968,
+            "ci_hi": 0.668,
+            "n_at_risk": 74
+          },
+          "12": {
+            "surv": 0.4005,
+            "ci_lo": 0.3142,
+            "ci_hi": 0.4852,
+            "n_at_risk": 47
+          },
+          "24": {
+            "surv": 0.214,
+            "ci_lo": 0.1446,
+            "ci_hi": 0.2925,
+            "n_at_risk": 19
+          }
+        }
+      },
+      "Pancreas_KRAS_WT": {
+        "n": 42,
+        "deaths": 25,
+        "median_os": 28.24,
+        "median_ci_lo": 20.58,
+        "median_ci_hi": 42.51,
+        "horizons": {
+          "3": {
+            "surv": 0.9024,
+            "ci_lo": 0.7606,
+            "ci_hi": 0.9622,
+            "n_at_risk": 37
+          },
+          "6": {
+            "surv": 0.878,
+            "ci_lo": 0.7315,
+            "ci_hi": 0.9473,
+            "n_at_risk": 35
+          },
+          "12": {
+            "surv": 0.8264,
+            "ci_lo": 0.6697,
+            "ci_hi": 0.9133,
+            "n_at_risk": 32
+          },
+          "24": {
+            "surv": 0.6236,
+            "ci_lo": 0.4456,
+            "ci_hi": 0.7589,
+            "n_at_risk": 19
+          }
+        }
+      },
+      "Prostate_AR_RB1_or_MultiTSG": {
+        "n": 422,
+        "deaths": 309,
+        "median_os": 17.23,
+        "median_ci_lo": 15.35,
+        "median_ci_hi": 19.53,
+        "horizons": {
+          "3": {
+            "surv": 0.9048,
+            "ci_lo": 0.8725,
+            "ci_hi": 0.9292,
+            "n_at_risk": 375
+          },
+          "6": {
+            "surv": 0.81,
+            "ci_lo": 0.7689,
+            "ci_hi": 0.8446,
+            "n_at_risk": 331
+          },
+          "12": {
+            "surv": 0.6443,
+            "ci_lo": 0.5955,
+            "ci_hi": 0.6888,
+            "n_at_risk": 247
+          },
+          "24": {
+            "surv": 0.4045,
+            "ci_lo": 0.3546,
+            "ci_hi": 0.4538,
+            "n_at_risk": 131
+          }
+        }
+      },
+      "Prostate_Single_TP53_or_PTEN": {
+        "n": 406,
+        "deaths": 202,
+        "median_os": 37.28,
+        "median_ci_lo": 33.8,
+        "median_ci_hi": 48.82,
+        "horizons": {
+          "3": {
+            "surv": 0.9602,
+            "ci_lo": 0.9359,
+            "ci_hi": 0.9754,
+            "n_at_risk": 385
+          },
+          "6": {
+            "surv": 0.9027,
+            "ci_lo": 0.8693,
+            "ci_hi": 0.928,
+            "n_at_risk": 361
+          },
+          "12": {
+            "surv": 0.8136,
+            "ci_lo": 0.7716,
+            "ci_hi": 0.8486,
+            "n_at_risk": 305
+          },
+          "24": {
+            "surv": 0.6518,
+            "ci_lo": 0.6,
+            "ci_hi": 0.6985,
+            "n_at_risk": 198
+          }
+        }
+      },
+      "Prostate_TSG_Intact_AR_WT": {
+        "n": 730,
+        "deaths": 273,
+        "median_os": 64.37,
+        "median_ci_lo": 56.35,
+        "median_ci_hi": 76.14,
+        "horizons": {
+          "3": {
+            "surv": 0.9821,
+            "ci_lo": 0.9693,
+            "ci_hi": 0.9895,
+            "n_at_risk": 707
+          },
+          "6": {
+            "surv": 0.9514,
+            "ci_lo": 0.9329,
+            "ci_hi": 0.9648,
+            "n_at_risk": 679
+          },
+          "12": {
+            "surv": 0.9078,
+            "ci_lo": 0.8839,
+            "ci_hi": 0.927,
+            "n_at_risk": 604
+          },
+          "24": {
+            "surv": 0.8066,
+            "ci_lo": 0.774,
+            "ci_hi": 0.835,
+            "n_at_risk": 443
+          }
+        }
+      }
+    },
+    "subtype_rank_12m": [
+      "Prostate_TSG_Intact_AR_WT",
+      "Breast_HRpos_HER2pos",
+      "Breast_HRpos_HER2neg_TP53wt",
+      "Breast_HRneg_HER2pos",
+      "Pancreas_KRAS_WT",
+      "Prostate_Single_TP53_or_PTEN",
+      "Breast_HRpos_HER2neg_TP53mut",
+      "CRC_KRAS_BRAF_WT",
+      "NSCLC_EGFR_Act",
+      "NSCLC_ALK_ROS1_RET",
+      "CRC_KRAS",
+      "Prostate_AR_RB1_or_MultiTSG",
+      "CRC_BRAF",
+      "Breast_TNBC",
+      "NSCLC_KRAS_STK11wt",
+      "NSCLC_Other_WT",
+      "Pancreas_KRAS_Mut",
+      "NSCLC_STK11_KEAP1"
+    ],
+    "legacy_tier_counts": {
+      "Poor": 2508,
+      "Favorable": 2071,
+      "Intermediate": 1718
+    },
+    "legacy_tier_survival": {
+      "Favorable": {
+        "n": 2071,
+        "deaths": 926,
+        "median_os": 49.91,
+        "median_ci_lo": 47.01,
+        "median_ci_hi": 54.25,
+        "horizons": {
+          "3": {
+            "surv": 0.9834,
+            "ci_lo": 0.9768,
+            "ci_hi": 0.9881,
+            "n_at_risk": 2000
+          },
+          "6": {
+            "surv": 0.9543,
+            "ci_lo": 0.9443,
+            "ci_hi": 0.9625,
+            "n_at_risk": 1924
+          },
+          "12": {
+            "surv": 0.8829,
+            "ci_lo": 0.8679,
+            "ci_hi": 0.8963,
+            "n_at_risk": 1666
+          },
+          "24": {
+            "surv": 0.7438,
+            "ci_lo": 0.7231,
+            "ci_hi": 0.7632,
+            "n_at_risk": 1181
+          }
+        },
+        "n_score_median": 9
+      },
+      "Intermediate": {
+        "n": 1718,
+        "deaths": 1131,
+        "median_os": 23.74,
+        "median_ci_lo": 21.8,
+        "median_ci_hi": 25.97,
+        "horizons": {
+          "3": {
+            "surv": 0.9166,
+            "ci_lo": 0.9025,
+            "ci_hi": 0.9288,
+            "n_at_risk": 1549
+          },
+          "6": {
+            "surv": 0.8259,
+            "ci_lo": 0.807,
+            "ci_hi": 0.8432,
+            "n_at_risk": 1376
+          },
+          "12": {
+            "surv": 0.6988,
+            "ci_lo": 0.6761,
+            "ci_hi": 0.7203,
+            "n_at_risk": 1104
+          },
+          "24": {
+            "surv": 0.4968,
+            "ci_lo": 0.4716,
+            "ci_hi": 0.5215,
+            "n_at_risk": 683
+          }
+        },
+        "n_score_median": 7
+      },
+      "Poor": {
+        "n": 2508,
+        "deaths": 1864,
+        "median_os": 15.16,
+        "median_ci_lo": 14.01,
+        "median_ci_hi": 16.47,
+        "horizons": {
+          "3": {
+            "surv": 0.8316,
+            "ci_lo": 0.8163,
+            "ci_hi": 0.8457,
+            "n_at_risk": 2054
+          },
+          "6": {
+            "surv": 0.7201,
+            "ci_lo": 0.7019,
+            "ci_hi": 0.7373,
+            "n_at_risk": 1760
+          },
+          "12": {
+            "surv": 0.5602,
+            "ci_lo": 0.5402,
+            "ci_hi": 0.5797,
+            "n_at_risk": 1303
+          },
+          "24": {
+            "surv": 0.3806,
+            "ci_lo": 0.3607,
+            "ci_hi": 0.4004,
+            "n_at_risk": 772
+          }
+        },
+        "n_score_median": 3
+      }
+    },
+    "model2_tier_survival": {
+      "Tier1": {
+        "n": 3050,
+        "deaths": 1418,
+        "median_os": 48.39,
+        "median_ci_lo": 45.93,
+        "median_ci_hi": 51.75,
+        "horizons": {
+          "3": {
+            "surv": 0.9811,
+            "ci_lo": 0.9756,
+            "ci_hi": 0.9854,
+            "n_at_risk": 2952
+          },
+          "6": {
+            "surv": 0.9508,
+            "ci_lo": 0.9424,
+            "ci_hi": 0.9579,
+            "n_at_risk": 2837
+          },
+          "12": {
+            "surv": 0.8818,
+            "ci_lo": 0.8695,
+            "ci_hi": 0.8929,
+            "n_at_risk": 2482
+          },
+          "24": {
+            "surv": 0.7399,
+            "ci_lo": 0.723,
+            "ci_hi": 0.756,
+            "n_at_risk": 1769
+          }
+        }
+      },
+      "Tier2": {
+        "n": 2218,
+        "deaths": 1642,
+        "median_os": 17.33,
+        "median_ci_lo": 16.34,
+        "median_ci_hi": 18.28,
+        "horizons": {
+          "3": {
+            "surv": 0.9029,
+            "ci_lo": 0.8897,
+            "ci_hi": 0.9146,
+            "n_at_risk": 1967
+          },
+          "6": {
+            "surv": 0.7868,
+            "ci_lo": 0.769,
+            "ci_hi": 0.8034,
+            "n_at_risk": 1692
+          },
+          "12": {
+            "surv": 0.6162,
+            "ci_lo": 0.5952,
+            "ci_hi": 0.6365,
+            "n_at_risk": 1257
+          },
+          "24": {
+            "surv": 0.391,
+            "ci_lo": 0.3695,
+            "ci_hi": 0.4123,
+            "n_at_risk": 701
+          }
+        }
+      },
+      "Tier3": {
+        "n": 834,
+        "deaths": 686,
+        "median_os": 8.55,
+        "median_ci_lo": 7.36,
+        "median_ci_hi": 9.73,
+        "horizons": {
+          "3": {
+            "surv": 0.7404,
+            "ci_lo": 0.709,
+            "ci_hi": 0.769,
+            "n_at_risk": 605
+          },
+          "6": {
+            "surv": 0.5891,
+            "ci_lo": 0.5545,
+            "ci_hi": 0.6219,
+            "n_at_risk": 473
+          },
+          "12": {
+            "surv": 0.3986,
+            "ci_lo": 0.3646,
+            "ci_hi": 0.4324,
+            "n_at_risk": 301
+          },
+          "24": {
+            "surv": 0.2397,
+            "ci_lo": 0.2096,
+            "ci_hi": 0.2709,
+            "n_at_risk": 154
+          }
+        }
+      },
+      "Tier4": {
+        "n": 195,
+        "deaths": 175,
+        "median_os": 2.47,
+        "median_ci_lo": 1.91,
+        "median_ci_hi": 2.89,
+        "horizons": {
+          "3": {
+            "surv": 0.4219,
+            "ci_lo": 0.3511,
+            "ci_hi": 0.491,
+            "n_at_risk": 79
+          },
+          "6": {
+            "surv": 0.3143,
+            "ci_lo": 0.2493,
+            "ci_hi": 0.3812,
+            "n_at_risk": 58
+          },
+          "12": {
+            "surv": 0.1951,
+            "ci_lo": 0.141,
+            "ci_hi": 0.2557,
+            "n_at_risk": 33
+          },
+          "24": {
+            "surv": 0.0782,
+            "ci_lo": 0.0438,
+            "ci_hi": 0.1254,
+            "n_at_risk": 12
+          }
+        }
+      }
+    },
+    "mis_triage": {
+      "nsclc_actionable_n": 719,
+      "nsclc_actionable_in_poor_n": 716,
+      "nsclc_actionable_in_poor_pct": 99.6,
+      "nsclc_actionable_poor_survival": {
+        "n": 716,
+        "deaths": 469,
+        "survival": {
+          "n": 716,
+          "deaths": 469,
+          "median_os": 26.2,
+          "median_ci_lo": 23.44,
+          "median_ci_hi": 29.29,
+          "horizons": {
+            "3": {
+              "surv": 0.9179,
+              "ci_lo": 0.8951,
+              "ci_hi": 0.9359,
+              "n_at_risk": 643
+            },
+            "6": {
+              "surv": 0.842,
+              "ci_lo": 0.8128,
+              "ci_hi": 0.867,
+              "n_at_risk": 587
+            },
+            "12": {
+              "surv": 0.7099,
+              "ci_lo": 0.6745,
+              "ci_hi": 0.7422,
+              "n_at_risk": 469
+            },
+            "24": {
+              "surv": 0.5332,
+              "ci_lo": 0.4941,
+              "ci_hi": 0.5707,
+              "n_at_risk": 308
+            }
+          }
+        }
+      },
+      "tnbc_n": 313,
+      "tnbc_in_favorable_n": 162,
+      "tnbc_in_favorable_pct": 51.8,
+      "tnbc_favorable_survival": {
+        "n": 162,
+        "deaths": 94,
+        "survival": {
+          "n": 162,
+          "deaths": 94,
+          "median_os": 20.25,
+          "median_ci_lo": 15.98,
+          "median_ci_hi": 28.41,
+          "horizons": {
+            "3": {
+              "surv": 0.9237,
+              "ci_lo": 0.8695,
+              "ci_hi": 0.9559,
+              "n_at_risk": 142
+            },
+            "6": {
+              "surv": 0.8779,
+              "ci_lo": 0.8152,
+              "ci_hi": 0.9203,
+              "n_at_risk": 132
+            },
+            "12": {
+              "surv": 0.6971,
+              "ci_lo": 0.6158,
+              "ci_hi": 0.7645,
+              "n_at_risk": 94
+            },
+            "24": {
+              "surv": 0.4678,
+              "ci_lo": 0.3811,
+              "ci_hi": 0.5497,
+              "n_at_risk": 52
+            }
+          }
+        }
+      },
+      "prostate_aggressive_n": 422,
+      "prostate_aggressive_in_favorable_n": 220,
+      "prostate_aggressive_in_favorable_pct": 52.1,
+      "prostate_aggressive_favorable_survival": {
+        "n": 220,
+        "deaths": 146,
+        "survival": {
+          "n": 220,
+          "deaths": 146,
+          "median_os": 24.16,
+          "median_ci_lo": 18.35,
+          "median_ci_hi": 30.9,
+          "horizons": {
+            "3": {
+              "surv": 0.9771,
+              "ci_lo": 0.9459,
+              "ci_hi": 0.9904,
+              "n_at_risk": 212
+            },
+            "6": {
+              "surv": 0.8981,
+              "ci_lo": 0.8493,
+              "ci_hi": 0.9317,
+              "n_at_risk": 192
+            },
+            "12": {
+              "surv": 0.7495,
+              "ci_lo": 0.6852,
+              "ci_hi": 0.8026,
+              "n_at_risk": 151
+            },
+            "24": {
+              "surv": 0.5032,
+              "ci_lo": 0.4307,
+              "ci_hi": 0.5713,
+              "n_at_risk": 84
+            }
+          }
+        }
+      }
+    }
+  },
+  "leakage": {
+    "incident_n": 4073,
+    "site_flags_appearing_only_in_days_1_to_30": {
+      "BL_LIVER": 68,
+      "BL_CNS": 159,
+      "BL_LUNG": 51,
+      "BL_OTHER_VISC": 63
+    },
+    "ecog_records_chosen_after_bone_metastasis_in_old_window": 1051,
+    "subtype_reassigned_when_later_specimens_removed": 3,
+    "subtype_changes_t0_plus_30d_invariant_v32": 2,
+    "subtype_changes_all_later_specimens_invariant_v32": 3,
+    "patients_changing_molecular_subtype_when_using_t0_plus_30d": 2,
+    "patients_changing_molecular_subtype_when_using_all_specimens": 3,
+    "deaths_within_30_days_in_incident_cohort": 168,
+    "deaths_within_30_days_full_cohort": 198
+  },
+  "informative_truncation": {
+    "term": "log2(1 + entry_months_from_bone_met_to_sequencing)",
+    "n": 10370,
+    "deaths": 6548,
+    "hr": 1.098,
+    "ci_lo": 1.078,
+    "ci_hi": 1.117,
+    "p": 1.5817647299373431e-24,
+    "covariate_timing": "strict_le_t_bone_clinical_preceding_90d_denovo_and_le_entry_molecular_true_18_subtype"
+  },
+  "estimands_12m": {
+    "full_cohort_left_truncated_km": 0.6113,
+    "full_cohort_ipcw_weighted_survival": 0.6579,
+    "full_cohort_ipcw_n": 8664,
+    "incident_kaplan_meier": 0.5569,
+    "incident_ipcw_weighted_survival": 0.5569
+  },
+  "landmark_counts": {
+    "definition": "At risk at a landmark means the patient has already entered follow-up (entry time at or before the landmark) and is still alive and uncensored.",
+    "breast_month_12_stored_count": 2225,
+    "breast_month_12_corrected_count": 1637,
+    "rows": [
+      {
+        "group": "Overall",
+        "landmark_months": 0,
+        "n_including_future_entrants": 10370,
+        "n_at_risk_already_entered": 4073
+      },
+      {
+        "group": "Overall",
+        "landmark_months": 3,
+        "n_including_future_entrants": 9264,
+        "n_at_risk_already_entered": 6137
+      },
+      {
+        "group": "Overall",
+        "landmark_months": 6,
+        "n_including_future_entrants": 8322,
+        "n_at_risk_already_entered": 5950
+      },
+      {
+        "group": "Overall",
+        "landmark_months": 12,
+        "n_including_future_entrants": 6842,
+        "n_at_risk_already_entered": 5136
+      },
+      {
+        "group": "Breast Cancer",
+        "landmark_months": 0,
+        "n_including_future_entrants": 2901,
+        "n_at_risk_already_entered": 819
+      },
+      {
+        "group": "Breast Cancer",
+        "landmark_months": 3,
+        "n_including_future_entrants": 2729,
+        "n_at_risk_already_entered": 1714
+      },
+      {
+        "group": "Breast Cancer",
+        "landmark_months": 6,
+        "n_including_future_entrants": 2559,
+        "n_at_risk_already_entered": 1778
+      },
+      {
+        "group": "Breast Cancer",
+        "landmark_months": 12,
+        "n_including_future_entrants": 2225,
+        "n_at_risk_already_entered": 1637
+      },
+      {
+        "group": "Colorectal Cancer",
+        "landmark_months": 0,
+        "n_including_future_entrants": 1160,
+        "n_at_risk_already_entered": 791
+      },
+      {
+        "group": "Colorectal Cancer",
+        "landmark_months": 3,
+        "n_including_future_entrants": 951,
+        "n_at_risk_already_entered": 725
+      },
+      {
+        "group": "Colorectal Cancer",
+        "landmark_months": 6,
+        "n_including_future_entrants": 794,
+        "n_at_risk_already_entered": 620
+      },
+      {
+        "group": "Colorectal Cancer",
+        "landmark_months": 12,
+        "n_including_future_entrants": 580,
+        "n_at_risk_already_entered": 443
+      },
+      {
+        "group": "Non-Small Cell Lung Cancer",
+        "landmark_months": 0,
+        "n_including_future_entrants": 3732,
+        "n_at_risk_already_entered": 1613
+      },
+      {
+        "group": "Non-Small Cell Lung Cancer",
+        "landmark_months": 3,
+        "n_including_future_entrants": 3238,
+        "n_at_risk_already_entered": 2479
+      },
+      {
+        "group": "Non-Small Cell Lung Cancer",
+        "landmark_months": 6,
+        "n_including_future_entrants": 2791,
+        "n_at_risk_already_entered": 2211
+      },
+      {
+        "group": "Non-Small Cell Lung Cancer",
+        "landmark_months": 12,
+        "n_including_future_entrants": 2140,
+        "n_at_risk_already_entered": 1741
+      },
+      {
+        "group": "Pancreatic Cancer",
+        "landmark_months": 0,
+        "n_including_future_entrants": 590,
+        "n_at_risk_already_entered": 421
+      },
+      {
+        "group": "Pancreatic Cancer",
+        "landmark_months": 3,
+        "n_including_future_entrants": 410,
+        "n_at_risk_already_entered": 324
+      },
+      {
+        "group": "Pancreatic Cancer",
+        "landmark_months": 6,
+        "n_including_future_entrants": 311,
+        "n_at_risk_already_entered": 239
+      },
+      {
+        "group": "Pancreatic Cancer",
+        "landmark_months": 12,
+        "n_including_future_entrants": 213,
+        "n_at_risk_already_entered": 162
+      },
+      {
+        "group": "Prostate Cancer",
+        "landmark_months": 0,
+        "n_including_future_entrants": 1987,
+        "n_at_risk_already_entered": 429
+      },
+      {
+        "group": "Prostate Cancer",
+        "landmark_months": 3,
+        "n_including_future_entrants": 1936,
+        "n_at_risk_already_entered": 895
+      },
+      {
+        "group": "Prostate Cancer",
+        "landmark_months": 6,
+        "n_including_future_entrants": 1867,
+        "n_at_risk_already_entered": 1102
+      },
+      {
+        "group": "Prostate Cancer",
+        "landmark_months": 12,
+        "n_including_future_entrants": 1684,
+        "n_at_risk_already_entered": 1153
+      }
+    ]
+  },
+  "radiotherapy": {
+    "old_window": "first radiotherapy on or after 30 days before bone metastasis",
+    "old_n": 5856,
+    "indexed_before_bone_metastasis_n": 176,
+    "corrected_rule": "first radiotherapy on or after the bone-metastasis date",
+    "corrected_n": 5782,
+    "corrected_deaths": 3952,
+    "corrected_survival_from_radiotherapy": {
+      "n": 5782,
+      "deaths": 3952,
+      "median_os": 13.64,
+      "median_ci_lo": 12.86,
+      "median_ci_hi": 14.6,
+      "horizons": {
+        "3": {
+          "surv": 0.8115,
+          "ci_lo": 0.7999,
+          "ci_hi": 0.8224,
+          "n_at_risk": 3872
+        },
+        "6": {
+          "surv": 0.6888,
+          "ci_lo": 0.6754,
+          "ci_hi": 0.7017,
+          "n_at_risk": 3376
+        },
+        "12": {
+          "surv": 0.5328,
+          "ci_lo": 0.5186,
+          "ci_hi": 0.5467,
+          "n_at_risk": 2602
+        },
+        "24": {
+          "surv": 0.3579,
+          "ci_lo": 0.3443,
+          "ci_hi": 0.3715,
+          "n_at_risk": 1610
+        }
+      }
+    }
+  },
+  "surgery": {
+    "columns": [
+      "PATIENT_ID",
+      "START_DATE",
+      "STOP_DATE",
+      "EVENT_TYPE",
+      "SUBTYPE"
+    ],
+    "subtype_counts_in_file": {
+      "PROCEDURE": 47599,
+      "SAMPLE": 28702
+    },
+    "anatomic_site_recorded": false,
+    "procedure_on_or_after_bone_metastasis_n_patients": 4556,
+    "procedure_on_or_after_bone_metastasis_n_records": 10492,
+    "procedure_before_bone_metastasis_n_patients": 4024,
+    "conclusion": "The public surgery timeline records only PROCEDURE or SAMPLE and a relative date. It does not identify bone, spine, or visceral operations, implants, or indications. A skeletal-procedure cohort and a competing-risk analysis of nonfatal surgical events cannot be formed from this file."
+  },
+  "denominators": {
+    "predicted_tier_shift_all_patients": 2626,
+    "predicted_tier_shift_denominator": 10370,
+    "twelve_month_threshold_crossings_all_patients": 928,
+    "twelve_month_threshold_crossings_among_patients_entered_before_12_months": 855,
+    "patients_entered_before_12_months": 8664,
+    "rule": "A change in predicted tier can be described for every patient. A 12-month threshold crossing is reported only for patients who had entered follow-up before 12 months."
+  },
+  "su2c_tertile_calibration": {
+    "n_with_survival": 106,
+    "decile_rule_patients_excluded": 29,
+    "decile_rule_note": "The previous decile calibration dropped groups smaller than 15 patients (60 + 17 = 77 of 106 retained).",
+    "tertile_patients_retained": 106,
+    "tertile_ici_12m": 0.0489,
+    "tertiles": [
+      {
+        "tertile": "High",
+        "n": 25,
+        "pred_surv": 0.9547,
+        "obs_surv": 0.96
+      },
+      {
+        "tertile": "Low",
+        "n": 60,
+        "pred_surv": 0.8712,
+        "obs_surv": 0.8116
+      },
+      {
+        "tertile": "Mid",
+        "n": 21,
+        "pred_surv": 0.9148,
+        "obs_surv": 0.8444
+      }
+    ],
+    "bone_biopsy_n": 50,
+    "predictor_note": "Liver and lung indicators are biopsy sites, not a dated metastatic inventory. Survival is measured from the SU2C clinical time origin, not from bone-metastasis onset."
+  }
+}

@@ -1,0 +1,19 @@
+R version: R version 4.5.3 (2026-03-11) 
+Platform: aarch64-apple-darwin25.3.0 
+OS: Darwin 27.4.0 
+Locale: C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8 
+
+Base packages:
+  base, compiler, datasets, graphics, grDevices, grid, methods, parallel, splines, stats, stats4, tcltk, tools, utils 
+
+Core analytical packages:
+  survival: 3.8.6
+  jsonlite: 2.0.0
+  cmprsk: 2.2.12
+  survey: 4.5
+  mitools: 2.7
+  sandwich: 3.1.1
+  lmtest: 0.9.40
+  dplyr: 1.2.0
+  tidyr: 1.3.2
+  boot: 1.3.32
