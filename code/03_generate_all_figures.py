@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Article 26 (Final Analysis) Stats Ledger + Publication Vector Figure Generator
+Article 26 (v3.2 — G2A-09) Stats Ledger + Publication Vector Figure Generator
 Generates strictly 2 Main Figures (2F + 2T = 4 main displays) + 2 Supplementary Figures.
 Hard compliance:
   - Pure vector PDF (pdf.fonttype=42, ps.fonttype=42, Type 3 fonts = 0)
@@ -49,7 +49,7 @@ else:
     BASE = _HERE.parents[2]
     RES = BASE / "_WORK" / "03_results"
     FIG = BASE / "_WORK" / "04_figures"
-    SUB_FIG = BASE / "figures"
+    SUB_FIG = BASE / "SUBMISSION" / "00_" / "Figure"
 FIG.mkdir(parents=True, exist_ok=True)
 SUB_FIG.mkdir(parents=True, exist_ok=True)
 
@@ -81,7 +81,7 @@ PRETTY = {
     "Breast_HRpos_HER2neg_TP53mut": ("Breast: HR+/HER2− (TP53-mut)", C_PURP),
     "Breast_TNBC": ("Breast: Triple-negative", C_PURP),
     "NSCLC_ALK_ROS1_RET": ("NSCLC: ALK/ROS1/RET SV/fusion", C_TEAL),
-    "NSCLC_EGFR_Act": ("NSCLC: Actionable EGFR", C_TEAL),
+    "NSCLC_EGFR_Act": ("NSCLC: Canonical/in-frame EGFR", C_TEAL),
     "NSCLC_KRAS_STK11wt": ("NSCLC: KRAS (STK11/KEAP1-WT)", C_TEAL),
     "NSCLC_Other_WT": ("NSCLC: Driver-negative / other", C_TEAL),
     "NSCLC_STK11_KEAP1": ("NSCLC: STK11 or KEAP1 mut", C_TEAL),
@@ -112,8 +112,8 @@ def write_stats_ledger():
     pog_v32 = R1V["external_frozen_v32_incident_transport"]["pog570_target5_327"]
     ledger = {
         "article_id": "A26",
-        "version": "final",
-        "target_journal_option_a": "unspecified",
+        "version": "v3.2.2",
+        "target_journal_option_a": "British Journal of Cancer",
         "code_hygiene": {
             **MR["metadata"]["v32_code_hygiene"],
             "age_adjusted_cox_sensitivities_removed": True,
@@ -162,7 +162,7 @@ def write_stats_ledger():
                 **{k: EV5["prad_su2c_2019_non_msk"][k] for k in ["total_study_patients","msk_patients_excluded","non_msk_patients_total","non_msk_os_n","non_msk_os_deaths","tp53_rb1_hr","tp53_rb1_logrank_p"]},
                 "external_c_index": R1V["external_frozen_v32_incident_transport"]["su2c_non_msk_106"]["frozen_v32_incident_c"],
                 "external_c_index_bone_subset": R1V["external_frozen_v32_incident_transport"]["su2c_non_msk_106"]["frozen_v32_incident_bone_c"],
-                "note": "Aligned to frozen final incident transport (n=106 all non-MSK; documented non-MSK n=105 C=0.6258 / bone 0.6859).",
+                "note": "Aligned to frozen v3.2.2 incident transport (n=106 all non-MSK; documented non-MSK n=105 C=0.6258 / bone 0.6859).",
             },
             "pog570_bcgsc_2020_canada": {
                 "total_study_patients": EV5["pog570_bcgsc_2020_canada"]["total_study_patients"],
@@ -320,19 +320,14 @@ def make_figure_2():
     ax2.legend(frameon=False, loc="upper right", fontsize=7.0)
     ax2.text(-0.10, 1.04, "b", transform=ax2.transAxes, fontsize=10.5, fontweight="bold")
 
-    onco = EV5["luad_oncosg_2020_singapore"]
     fig.text(
-        0.50, 0.015,
-        f"*Exploratory partial-score transport of frozen incident-cohort weights (native clocks): "
-        f"SU2C non-MSK mCRPC (n={su2c_106['n']} [{su2c_105['n']} doc.]): TP53/RB1 HR {su2c_106['tp53_rb1_hr']:.2f} "
-        f"(P={su2c_106['tp53_rb1_logrank_p']:.4f}), C={su2c_106['frozen_v32_incident_c']:.3f} [{su2c_105['frozen_v32_incident_c']:.3f}], "
-        f"bone C={su2c_106['frozen_v32_incident_bone_c']:.3f} [{su2c_105['frozen_v32_incident_bone_c']:.3f}];\n"
-        f"OncoSG Stage III/IV LUAD (n={onco['stage_iii_iv_n']}): EGFR+ HR {onco['stage_iii_iv_egfr_hr']:.2f} "
-        f"(P={onco['stage_iii_iv_egfr_logrank_p']:.4f}); FUSCC TNBC (n=29 bone, 6m OS 69.5% [42.4–85.7%]); MBCProject (n=301).",
-        ha="center", va="bottom", fontsize=7.0, color=C_DARK,
+        0.50, 0.028,
+        "*POG570 (n = 327; 8 skeletal biopsies): exploratory partial-score transport from biopsy/enrollment "
+        "(additional external benchmarks in Table S3).",
+        ha="center", va="bottom", fontsize=7.3, color=C_DARK,
     )
 
-    plt.subplots_adjust(left=0.07, right=0.98, top=0.89, bottom=0.21, wspace=0.22)
+    plt.subplots_adjust(left=0.07, right=0.98, top=0.89, bottom=0.17, wspace=0.22)
     out = FIG / "Figure_2.pdf"
     fig.savefig(out, format="pdf")
     plt.close(fig)
@@ -417,7 +412,7 @@ def main():
         fp = SUB_FIG / old_f
         if fp.exists():
             fp.unlink()
-            print(f"Removed excess/supp from figures/: {fp.name}")
+            print(f"Removed excess/supp from SUBMISSION/Figure: {fp.name}")
     for old_f in ["Figure_3.pdf", "Figure_4.pdf", "Figure_5.pdf"]:
         fp = FIG / old_f
         if fp.exists():
